@@ -634,12 +634,18 @@
         });
       }
 
-      // 5. Залётный вид
+      // 5. Залётный или кочующий вид
       if (/ЗАЛ[ЁЕ]ТНЫЙ\s+ВИД/i.test(status)) {
         pageBadges.push({
           label: 'Залётный вид',
           tone: 'blue',
           title: 'Редкий залётный вид на территории России'
+        });
+      } else if (/КОЧУЮЩИЙ\s+ВИД/i.test(status)) {
+        pageBadges.push({
+          label: 'Кочующий вид',
+          tone: 'blue',
+          title: 'Регулярный кочующий вид на территории и в водах России'
         });
       }
 
@@ -693,6 +699,11 @@
         src: 'https://upload.wikimedia.org/wikipedia/commons/2/27/Weibliche_Eiderente_%28Somateria_mollissima%29_auf_Norderney_03.jpg',
         fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Weibliche_Eiderente_%28Somateria_mollissima%29_auf_Norderney_03.jpg/960px-Weibliche_Eiderente_%28Somateria_mollissima%29_auf_Norderney_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
         creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Weibliche_Eiderente_(Somateria_mollissima)_auf_Norderney_03.jpg" target="_blank" rel="noopener noreferrer">Stephan Sprinz</a>, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, via Wikimedia Commons'
+      },
+      'gaviidae': {
+        src: 'https://upload.wikimedia.org/wikipedia/commons/d/de/Gavia_immer1_BS.jpg',
+        fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Gavia_immer1_BS.jpg/960px-Gavia_immer1_BS.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+        creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Gavia_immer1_BS.jpg" target="_blank" rel="noopener noreferrer">Cephas</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>, via Wikimedia Commons'
       }
     };
 
@@ -3768,6 +3779,20 @@
 
       // ==================== ГАГАРОВЫЕ (5 видов) ====================
       'gavia-stellata': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/a/af/Red-throated_diver_%28Gavia_stellata%29%2C_Seltjarnarnes%2C_Iceland.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Red-throated_diver_%28Gavia_stellata%29%2C_Seltjarnarnes%2C_Iceland.jpg/960px-Red-throated_diver_%28Gavia_stellata%29%2C_Seltjarnarnes%2C_Iceland.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Брачный наряд',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Red-throated_diver_(Gavia_stellata),_Seltjarnarnes,_Iceland.jpg" target="_blank" rel="noopener noreferrer">Hobbyfotowiki</a>, CC0, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/c/cd/Red-throated_Loon_Gavia_stellata_Belgrade%2C_Serbia.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Red-throated_Loon_Gavia_stellata_Belgrade%2C_Serbia.jpg/960px-Red-throated_Loon_Gavia_stellata_Belgrade%2C_Serbia.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Зимний наряд',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Red-throated_Loon_Gavia_stellata_Belgrade,_Serbia.jpg" target="_blank" rel="noopener noreferrer">Иван Везенковић</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гагарообразные / Гагаровые.',
         status: 'МСОП (LC — вызывающий наименьшие опасения) | КК РФ (Региональные)',
         ecoRole: 'Рыбоядный хищник северных тундровых и прибрежных морских экосистем; биоиндикатор чистоты водоемов.',
@@ -3794,6 +3819,26 @@
         ]
       },
       'gavia-arctica': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/d/d0/Gavia_arctica_431603954.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Gavia_arctica_431603954.jpg/960px-Gavia_arctica_431603954.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Брачный наряд',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Gavia_arctica_431603954.jpg" target="_blank" rel="noopener noreferrer">Jan Ebr &amp; Ivana Ebrová</a>, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/2/25/IMG_%D0%9A%D1%96%D0%BD%D0%B1%D1%83%D1%80%D0%BD2.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/IMG_%D0%9A%D1%96%D0%BD%D0%B1%D1%83%D1%80%D0%BD2.jpg/960px-IMG_%D0%9A%D1%96%D0%BD%D0%B1%D1%83%D1%80%D0%BD2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Зимний наряд',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:IMG_%D0%9A%D1%96%D0%BD%D0%B1%D1%83%D1%80%D0%BD2.jpg" target="_blank" rel="noopener noreferrer">SNCH</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/c/c9/Black-throated_Diver%2C_wing_spread%2C_Estonia.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Black-throated_Diver%2C_wing_spread%2C_Estonia.jpg/960px-Black-throated_Diver%2C_wing_spread%2C_Estonia.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'С расправленными крыльями',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Black-throated_Diver,_wing_spread,_Estonia.jpg" target="_blank" rel="noopener noreferrer">B6la3r</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гагарообразные / Гагаровые.',
         status: 'КК РФ (Кат. 2 — европейские популяции) | МСОП (LC — вызывающий наименьшие опасения)',
         ecoRole: 'Рыбоядный хищник крупных чистых озер тундры и тайги; чувствительный индикатор сохранности пресноводных экосистем.',
@@ -3820,6 +3865,20 @@
         ]
       },
       'gavia-pacifica': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/f/f8/Pacific_loon_%2850113033583%29.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Pacific_loon_%2850113033583%29.jpg/960px-Pacific_loon_%2850113033583%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Брачный наряд',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Pacific_loon_(50113033583).jpg" target="_blank" rel="noopener noreferrer">USFWSAlaska</a>, Public domain, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/3/33/Gavia_pacifica_143276247.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Gavia_pacifica_143276247.jpg/960px-Gavia_pacifica_143276247.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Зимний наряд',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Gavia_pacifica_143276247.jpg" target="_blank" rel="noopener noreferrer">Chrissy McClarren and Andy Reago</a>, CC0, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гагарообразные / Гагаровые.',
         status: 'МСОП (LC — вызывающий наименьшие опасения) | Обычный вид',
         ecoRole: 'Рыбоядный хищник арктических тундровых озер и прибрежных вод Тихого океана.',
@@ -3846,6 +3905,26 @@
         ]
       },
       'gavia-immer': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/b/b0/Gavia_immer_-Minocqua%2C_Wisconsin%2C_USA_-swimming-8.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gavia_immer_-Minocqua%2C_Wisconsin%2C_USA_-swimming-8.jpg/960px-Gavia_immer_-Minocqua%2C_Wisconsin%2C_USA_-swimming-8.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Брачный наряд',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Gavia_immer_-Minocqua,_Wisconsin,_USA_-swimming-8.jpg" target="_blank" rel="noopener noreferrer">John Picken from Chicago, USA</a>, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer">CC BY 2.0</a>, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/c/c8/Common_Loon_%28Gavia_immer%29_in_the_Morro_Bay.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Common_Loon_%28Gavia_immer%29_in_the_Morro_Bay.jpg/960px-Common_Loon_%28Gavia_immer%29_in_the_Morro_Bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Зимний наряд',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Common_Loon_(Gavia_immer)_in_the_Morro_Bay.jpg" target="_blank" rel="noopener noreferrer">&quot;Mike&quot; Michael L. Baird</a>, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer">CC BY 2.0</a>, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/7/79/Great_Northern_Diver_%28_Gavia_immer_%29_Juvenile_..._Scarborough_Harbour_%2C_Yorkshire_%2853444138635%29.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Great_Northern_Diver_%28_Gavia_immer_%29_Juvenile_..._Scarborough_Harbour_%2C_Yorkshire_%2853444138635%29.jpg/960px-Great_Northern_Diver_%28_Gavia_immer_%29_Juvenile_..._Scarborough_Harbour_%2C_Yorkshire_%2853444138635%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Молодая птица',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Great_Northern_Diver_(_Gavia_immer_)_Juvenile_..._Scarborough_Harbour_,_Yorkshire_(53444138635).jpg" target="_blank" rel="noopener noreferrer">peterichman</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener noreferrer">CC BY-SA 2.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гагарообразные / Гагаровые.',
         status: 'МСОП (LC — вызывающий наименьшие опасения) | Залётный вид',
         ecoRole: 'Крупный рыбоядный хищник бореальных озер Северной Америки и прибрежных морских вод Северной Атлантики.',
@@ -3872,6 +3951,20 @@
         ]
       },
       'gavia-adamsii': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/e/ee/Yellow-billed_Loon_Chipp_South_8-12-13_Ryan_Askren.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Yellow-billed_Loon_Chipp_South_8-12-13_Ryan_Askren.jpg/960px-Yellow-billed_Loon_Chipp_South_8-12-13_Ryan_Askren.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Брачный наряд',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Yellow-billed_Loon_Chipp_South_8-12-13_Ryan_Askren.jpg" target="_blank" rel="noopener noreferrer">Ryan Askren, USGS, Alaska Science Center</a>, Public domain, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/0/04/Gavia_adamsii_177470028.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Gavia_adamsii_177470028.jpg/960px-Gavia_adamsii_177470028.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Зимний наряд',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Gavia_adamsii_177470028.jpg" target="_blank" rel="noopener noreferrer">Fred Derks</a>, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гагарообразные / Гагаровые.',
         status: 'КК РФ (Кат. 3) | МСОП (NT — близкий к уязвимому положению)',
         ecoRole: 'Крупнейший рыбоядный хищник высокоарктических тундровых озер и полярных морей.',
@@ -3895,6 +3988,86 @@
           'Промышленное освоение Арктики (нефтегазодобыча, судоходство) и риск нефтяных разливов на путях миграции и зимовках.',
           'Гибель птиц (прилов) в рыболовных сетях на морских зимовках и речных путях пролета, а также браконьерский отстрел.',
           'Изменение климата в Арктике (деградация вечной мерзлоты, спуски и обмеление глубоких тундровых озер).'
+        ]
+      },
+
+      // ==================== АЛЬБАТРОСОВЫЕ (3 вида) ====================
+      'phoebastria-albatrus': {
+        taxonomyExtra: 'Буревестникообразные / Альбатросовые.',
+        status: 'КК РФ (Кат. 3) | МСОП (VU — уязвимый вид)',
+        ecoRole: 'Крупный пелагический хищник Северной Пацифики; потребитель кальмаров и рыбы в зонах апвеллинга и континентального шельфа.',
+        mass: '♂ 4,0–5,5 кг | ♀ 3,5–4,8 кг',
+        size: '84–94 см / 213–229 см',
+        dimorphism: 'Не выражен по окраске (самец в среднем немного крупнее). Взрослые птицы снежно-белые с золотисто-желтым налетом на голове и затылке, черно-белыми крыльями и темным концом хвоста. Молодые (до 5–8 лет) шоколадно-бурые и белеют постепенно с каждой линькой.',
+        features: 'Самый крупный альбатрос Северного полушария и самая крупная морская птица в водах России. Массивный розовый клюв с голубовато-серым кончиком и трубчатыми ноздрями по бокам (солевыводящие железы позволяют пить морскую воду).',
+        distribution: 'Гнездится почти исключительно на двух вулканических островах Японии — Торисима (более 80% популяции) и Минами-Кодзима (архипелаг Сенкаку), единично на островах Бонин и Мидуэй. Вне сезона размножения кочует по северу Тихого океана, регулярно заходит в дальневосточные моря России (Берингово, Охотское, воды Курил, Камчатки и Командорских островов).',
+        residence: 'Кочующий вид (в российских водах — редкий, но регулярный летне-осенний кочующий; в XX веке считался вымершим, но восстановился с ~25 особей до более чем 9 тысяч).',
+        biotope: 'Вне гнездования — открытые океанические просторы над кромкой континентального шельфа и подводными склонами; для гнездования — крутые травянистые и вулканические склоны океанических островов.',
+        diet: 'Преимущественно кальмары (головоногие моллюски), пелагическая рыба и икра летучих рыб; дополняется ракообразными и отходами рыболовного промысла.',
+        foraging: 'Кормится с поверхности океана, садясь на воду и хватая добычу, поднимающуюся к поверхности (часто ночью); изредка совершает неглубокие нырки. Находит скопления корма благодаря острому обонянию.',
+        behavior: 'Мастер динамического парения — преодолевает тысячи километров над волнами почти без взмахов крыльев. Способен перерабатывать пищу в высококалорийное «желудочное масло» для кормления птенца. Половой зрелости достигает в 5–7 лет, живет свыше 35–45 лет.',
+        display: 'Сложные ритуальные «танцы» на колонии: пары раскланиваются, щелкают клювами, поднимают клювы вертикально к небу, расправляют крылья и издают низкие хриплые, мычащие и скрипучие звуки.',
+        mating: 'Строгая моногамия (пожизненные пары, возвращающиеся на тот же гнездовой участок каждый год; часть взрослых птиц периодически пропускает сезон гнездования).',
+        nest: 'Наземное; невысокий холмик-углубление из вулканической почвы, песка и сухой травы на открытом пологом склоне острова.',
+        clutch: '1 яйцо (крупное, белое; при потере яйца повторной кладки в том же сезоне не бывает).',
+        incubation: '64–65 дней (насиживают оба родителя длинными сменами по 10–20 дней без еды).',
+        development: 'Птенцовый тип (птенец вылупляется в густом пуху, первые дни получает желудочное масло; встает на крыло и уходит в океан в возрасте 130–150 дней).',
+        threats: [
+          'Крайняя уязвимость из-за концентрации почти всей мировой популяции на одном действующем вулкане (о. Торисима — риск извержения, оползней и тайфунов).',
+          'Гибель (прилов) на крючках ярусного рыболовного промысла и столкновения с траловыми ваерами в Северной Пацифике.',
+          'Загрязнение океана пластиком (заглатывание фрагментов взрослыми птицами и скармливание птенцам), нефтью и тяжелыми металлами.'
+        ]
+      },
+      'phoebastria-immutabilis': {
+        taxonomyExtra: 'Буревестникообразные / Альбатросовые.',
+        status: 'МСОП (NT — близкий к уязвимому положению) | Кочующий вид',
+        ecoRole: 'Самый многочисленный альбатрос Северного полушария; ключевой потребитель пелагических кальмаров и икры летучих рыб в Тихом океане.',
+        mass: '♂ 2,4–3,5 кг | ♀ 2,0–3,0 кг',
+        size: '79–81 см / 195–203 см',
+        dimorphism: 'Не выражен по окраске (самец немного крупнее самки). Голова, шея, грудь, брюхо и надхвостье чисто белые; спина, верх крыльев и полоса на конце хвоста темно-бурые; вокруг глаз характерная темная «маска».',
+        features: 'Похож на гигантскую морскую чайку. Клюв желтовато-розовый с темным кончиком, лапы розоватые; испод крыла белый с широкой контрастной темной окантовкой и пятнами. Самка этого вида по кличке Уиздом (атолл Мидуэй) — старейшая известная дикая птица мира (возраст свыше 70 лет).',
+        distribution: 'Более 99% мировой популяции гнездится на Северо-Западных Гавайских островах (Мидуэй, Лайсан и др.), небольшие колонии есть в Мексике (о. Гуадалупе) и Японии (Бонин). Вне сезона размножения широко кочует по всей северной части Тихого океана, в России обычен в водах Курил, Камчатки, Командорских островов, Берингова и Охотского морей.',
+        residence: 'Кочующий вид (регулярный массовый летне-осенний посетитель дальневосточных морей России).',
+        biotope: 'Большую часть жизни проводит над открытым океаном вдали от берегов; гнездится на низменных коралловых атоллах, песчаных пляжах и прибрежных травянистых полянах.',
+        diet: 'Основу (до 65%) составляют пелагические кальмары; дополняется мелкой рыбой, икрой летучих рыб и морскими ракообразными.',
+        foraging: 'Кормится преимущественно ночью с поверхности воды, используя острое обоняние и зрение для поиска поднимающихся к поверхности кальмаров; реже сопровождает рыболовные суда, чем черноногий альбатрос.',
+        behavior: 'Необычайно выносливый летун — кормовые перелеты от гнезда до Алеутских островов и обратно достигают нескольких тысяч километров. На гнездовых островах почти не боится человека.',
+        display: 'Знаменитый сложный ритуальный танец, включающий до 25 последовательных элементов (поклоны, «фехтование» и щелканье клювами, прятанье клюва под крыло, запрокидывание головы с протяжным мычанием и свистом).',
+        mating: 'Строгая моногамия (пожизненные пары, хотя известны и устойчивые пары из двух самок, совместно выкармливающих птенца).',
+        nest: 'Наземное; неглубокая ямка в песке с невысоким валиком из грунта и травинок на открытом или поросшем травой участке атолла.',
+        clutch: '1 яйцо (белое с редкими буроватыми крапинами у тупого конца).',
+        incubation: '64–65 дней (насиживают оба родителя длинными сменами, в сумме самец и самка делят заботу почти поровну).',
+        development: 'Птенцовый тип (птенец выкармливается желудочным маслом и полупереваренными кальмарами; встает на крыло в возрасте 155–165 дней и не возвращается на сушу следующие 2–4 года).',
+        threats: [
+          'Затопление низменных коралловых атоллов Гавайского архипелага из-за повышения уровня Мирового океана, штормовых нагонов и цунами.',
+          'Массовое заглатывание морского пластика (родители скармливают пластик птенцам вместо пищи, что вызывает истощение и гибель) и отравление свинцовой краской на атолле Мидуэй.',
+          'Прилов в ярусном и траловом рыболовстве в Северной Пацифике, а также хищничество инвазивных мышей, крыс, кошек и собак на гнездовых островах.'
+        ]
+      },
+      'phoebastria-nigripes': {
+        taxonomyExtra: 'Буревестникообразные / Альбатросовые.',
+        status: 'МСОП (NT — близкий к уязвимому положению) | Кочующий вид',
+        ecoRole: 'Пелагический хищник и падальщик открытых вод Тихого океана; важный потребитель икры летучих рыб и кальмаров.',
+        mass: '♂ 2,8–4,3 кг | ♀ 2,6–3,5 кг',
+        size: '68–74 см / 190–220 см',
+        dimorphism: 'Не выражен по окраске (самец заметно крупнее и тяжелее самки). Оперение почти полностью темно-бурое (шоколадно-копченое) с белым кольцом вокруг основания клюва и белой полоской под глазом; у старых птиц надхвостье и подхвостье также белые.',
+        features: 'Единственный целиком темный альбатрос Северного полушария с полностью черными клювом и лапами (отсюда название). Молодых белоспинных альбатросов легко отличить от него по крупному розовому клюву.',
+        distribution: 'Более 95% популяции гнездится на Северо-Западных Гавайских островах (Мидуэй, Лайсан и др.), остальные — на островах Японии (Торисима, Бонин) и Мексики (Гуадалупе). Вне сезона размножения кочует по северу Тихого океана (несколько южнее и восточнее темноспинного), в России регулярно встречается у Курильских островов, Камчатки, Командор и на юге Берингова моря.',
+        residence: 'Кочующий вид (летний и осенний негнездящийся посетитель дальневосточных морей России).',
+        biotope: 'Открытые пелагические воды океана (включая более теплые субтропические течения); гнездится на открытых песчаных пляжах коралловых атоллов вблизи линии прибоя.',
+        diet: 'Икра летучих рыб (один из важнейших кормов), пелагические кальмары, рыба, глубоководные ракообразные, а также плавающая падаль и отходы рыбопромысловых судов.',
+        foraging: 'Собирает корм с поверхности воды, активно пользуясь обонянием. В отличие от темноспинного альбатроса, гораздо смелее и настойчивее сопровождает рыболовные суда, подбирая выбросы.',
+        behavior: 'При слабом ветре чаще других альбатросов переходит на машущий полет. Чтобы охладиться на раскаленных песчаных пляжах колонии, приподнимает перепончатые лапы над песком, отдавая тепло через сеть кровеносных сосудов. Известна продолжительность жизни свыше 60 лет.',
+        display: 'Выразительные парные танцы на песке: птицы кланяются, синхронно раскачивают головами, широко раскрывают крылья, поднимают клювы к небу и издают громкие мычащие, ржущие, скрипящие звуки и щелканье клювами.',
+        mating: 'Строгая моногамия (пожизненные пары; половой зрелости достигают в 5–7 лет; известны редкие случаи гибридизации с темноспинным альбатросом).',
+        nest: 'Наземное; простая неглубокая ямка в чистом песке на открытом пляже, почти без растительной выстилки.',
+        clutch: '1 яйцо (беловатое, иногда с буроватым крапом).',
+        incubation: '65–66 дней (насиживают оба родителя попеременно длинными сменами, вклад самца немного выше).',
+        development: 'Птенцовый тип (оба родителя выкармливают птенца желудочным маслом, икрой и рыбой; встает на крыло и покидает остров в возрасте около 140 дней).',
+        threats: [
+          'Массовая гибель (прилов) на крючках пелагических и донных ярусов — из-за привычки следовать за судами страдает от ярусного промысла сильнее других северных альбатросов (тысячи погибших птиц в год).',
+          'Затопление низменных гнездовых песчаных пляжей Гавайских атоллов вследствие подъема уровня океана, штормов и цунами.',
+          'Заглатывание плавающего пластика (особенно опасно для птенцов), а также накопление ртути и стойких органических загрязнителей.'
         ]
       }
     };
@@ -4003,7 +4176,7 @@ S|Белоклювая гагара|Gavia adamsii
 O|procellariiformes|Буревестникообразные, или Трубконосые|Procellariiformes
 F|diomedeidae|Альбатросовые, или Альбатросы|Diomedeidae
 S|Белоспинный альбатрос|Phoebastria albatrus
-S|Темноспинный альбатрос|Phoebastria immutabilis
+S|Темноспинный (лайсанский) альбатрос|Phoebastria immutabilis
 S|Черноногий альбатрос|Phoebastria nigripes
 F|procellariidae|Буревестниковые, или Буревестники|Procellariidae
 S|Глупыш|Fulmarus glacialis
