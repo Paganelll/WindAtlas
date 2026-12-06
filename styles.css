@@ -686,6 +686,33 @@ img, video {
   .xl\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
+/* Адаптация панели поиска и выпадающего списка на мобильных экранах */
+#search-results {
+  max-width: calc(100vw - 2rem);
+  overflow-x: hidden;
+}
+
+@media (max-width: 767px) {
+  #site-header > div > div:last-child {
+    position: relative;
+    width: 100%;
+  }
+  #search-wrapper {
+    position: static;
+    flex: 1 1 0%;
+    width: auto;
+    min-width: 0;
+  }
+  #search-results {
+    left: 0;
+    right: 0;
+    top: 100%;
+    width: 100%;
+    max-width: 100%;
+    max-height: min(20rem, 60vh);
+  }
+}
+
 /* 6. Кнопка переключения темы */
 .theme-toggle-btn {
   display: inline-flex;
