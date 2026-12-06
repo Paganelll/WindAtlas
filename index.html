@@ -27,6 +27,21 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
+  <!-- Ранняя инициализация темы до отрисовки (без мигания светлого экрана) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('atlas-theme');
+        var theme = (saved === 'dark' || saved === 'light')
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+        var metaTheme = document.querySelector('meta[name="theme-color"]');
+        if (metaTheme) metaTheme.setAttribute('content', theme === 'dark' ? '#131814' : '#7D8F7D');
+      } catch (e) {}
+    })();
+  </script>
+
   <!-- Локальная таблица стилей (автономная, без зависимости от Tailwind CDN) -->
   <link rel="stylesheet" href="styles.css" />
 
@@ -156,42 +171,63 @@
         </a>
       </nav>
 
-      <!-- Правая часть: Живой поиск по видам -->
-      <div class="relative w-48 sm:w-64 lg:w-72 shrink-0" id="search-wrapper">
-        <div class="relative flex items-center">
-          <svg
-            class="w-4 h-4 text-sage-muted absolute left-3.5 pointer-events-none"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            viewBox="0 0 24 24"
-            aria-hidden="true"
-          >
-            <circle cx="11" cy="11" r="7"></circle>
-            <path d="M21 21l-4.35-4.35" stroke-linecap="round"></path>
-          </svg>
-          <input
-            type="text"
-            id="species-search"
-            placeholder="Поиск вида..."
-            autocomplete="off"
-            aria-label="Поиск вида птиц"
-            class="w-full pl-10 pr-8 py-2 text-sm bg-sage-bg/80 border border-sage-cardBorder rounded-xl text-sage-dark placeholder:text-sage-muted/75 focus:outline-none focus:bg-white focus:border-sage-bar focus:ring-2 focus:ring-sage-bar/20 transition-all"
-          />
-          <button
-            type="button"
-            id="search-clear"
-            aria-label="Очистить поиск"
-            class="hidden absolute right-2.5 text-sage-muted hover:text-sage-dark p-1 rounded-md text-xs leading-none"
-          >
-            ✕
-          </button>
+      <!-- Правая часть: Живой поиск по видам + Переключатель темы -->
+      <div class="flex items-center gap-2 shrink-0">
+        <div class="relative w-48 sm:w-64 lg:w-72 shrink-0" id="search-wrapper">
+          <div class="relative flex items-center">
+            <svg
+              class="w-4 h-4 text-sage-muted absolute left-3.5 pointer-events-none"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M21 21l-4.35-4.35" stroke-linecap="round"></path>
+            </svg>
+            <input
+              type="text"
+              id="species-search"
+              placeholder="Поиск вида..."
+              autocomplete="off"
+              aria-label="Поиск вида птиц"
+              class="w-full pl-10 pr-8 py-2 text-sm bg-sage-bg/80 border border-sage-cardBorder rounded-xl text-sage-dark placeholder:text-sage-muted/75 focus:outline-none focus:bg-white focus:border-sage-bar focus:ring-2 focus:ring-sage-bar/20 transition-all"
+            />
+            <button
+              type="button"
+              id="search-clear"
+              aria-label="Очистить поиск"
+              class="hidden absolute right-2.5 text-sage-muted hover:text-sage-dark p-1 rounded-md text-xs leading-none"
+            >
+              ✕
+            </button>
+          </div>
+          <!-- Выпадающий список результатов -->
+          <div
+            id="search-results"
+            class="hidden absolute right-0 mt-2 w-72 sm:w-80 max-h-80 overflow-y-auto bg-white border border-sage-cardBorder rounded-2xl shadow-xl z-50 divide-y divide-sage-border/60"
+          ></div>
         </div>
-        <!-- Выпадающий список результатов -->
-        <div
-          id="search-results"
-          class="hidden absolute right-0 mt-2 w-72 sm:w-80 max-h-80 overflow-y-auto bg-white border border-sage-cardBorder rounded-2xl shadow-xl z-50 divide-y divide-sage-border/60"
-        ></div>
+
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle-btn"
+          aria-label="Включить тёмную тему"
+          aria-pressed="false"
+          title="Переключить тему оформления"
+        >
+          <!-- Луна (светлая тема -> переключить на тёмную) -->
+          <svg class="theme-icon-moon w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <!-- Солнце (тёмная тема -> переключить на светлую) -->
+          <svg class="theme-icon-sun w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke-linecap="round"></path>
+          </svg>
+        </button>
       </div>
     </div>
   </header>
@@ -5362,7 +5398,62 @@ S|Ржавчатый трупиал|Euphagus carolinus
       if (header) header.classList.remove('header-hidden');
       router();
     });
+    function initTheme() {
+      const btn = document.getElementById('theme-toggle');
+      const root = document.documentElement;
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+
+      const applyTheme = (theme, persist) => {
+        const next = theme === 'dark' ? 'dark' : 'light';
+        root.setAttribute('data-theme', next);
+        if (metaTheme) {
+          metaTheme.setAttribute('content', next === 'dark' ? '#131814' : '#7D8F7D');
+        }
+        if (btn) {
+          const isDark = next === 'dark';
+          btn.setAttribute('aria-pressed', String(isDark));
+          const label = isDark ? 'Включить светлую тему' : 'Включить тёмную тему';
+          btn.setAttribute('aria-label', label);
+          btn.setAttribute('title', label);
+        }
+        if (persist) {
+          try {
+            localStorage.setItem('atlas-theme', next);
+          } catch (e) {}
+        }
+      };
+
+      const current = root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      applyTheme(current, false);
+
+      if (btn) {
+        btn.addEventListener('click', () => {
+          const active = root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+          applyTheme(active === 'dark' ? 'light' : 'dark', true);
+        });
+      }
+
+      if (window.matchMedia) {
+        const mq = window.matchMedia('(prefers-color-scheme: dark)');
+        const onSystemChange = (e) => {
+          try {
+            const saved = localStorage.getItem('atlas-theme');
+            if (saved === 'dark' || saved === 'light') return;
+          } catch (err) {}
+          applyTheme(e.matches ? 'dark' : 'light', false);
+        };
+        if (mq.addEventListener) mq.addEventListener('change', onSystemChange);
+      }
+
+      window.addEventListener('storage', (e) => {
+        if (e.key === 'atlas-theme' && (e.newValue === 'dark' || e.newValue === 'light')) {
+          applyTheme(e.newValue, false);
+        }
+      });
+    }
+
     window.addEventListener('DOMContentLoaded', () => {
+      initTheme();
       router();
       initSearch();
       initLightbox();

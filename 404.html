@@ -152,9 +152,60 @@
       text-decoration: none;
     }
     .p404-footer a:hover { color: #2F3E2F; text-decoration: underline; }
+
+    html[data-theme="dark"] { color-scheme: dark; }
+    html[data-theme="dark"] body { background-color: #131814; color: #E8EFE8; }
+    html[data-theme="dark"] .p404-card {
+      background: #1B221C;
+      border-color: #344237;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+    }
+    html[data-theme="dark"] .p404-brand { color: #E8EFE8; }
+    html[data-theme="dark"] .p404-badge {
+      background: #232C24;
+      border-color: #344237;
+      color: #9BB59D;
+    }
+    html[data-theme="dark"] .p404-code { color: #8CA88E; }
+    html[data-theme="dark"] .p404-title { color: #E8EFE8; }
+    html[data-theme="dark"] .p404-text { color: #A3B3A4; }
+    html[data-theme="dark"] .p404-btn-primary { background: #5C745F; color: #FFFFFF; }
+    html[data-theme="dark"] .p404-btn-primary:hover { background: #6B846E; }
+    html[data-theme="dark"] .p404-btn-secondary {
+      background: #232C24;
+      border-color: #344237;
+      color: #E8EFE8;
+    }
+    html[data-theme="dark"] .p404-btn-secondary:hover { background: #2D382F; }
+    html[data-theme="dark"] .p404-btn-redbook {
+      background: rgba(159, 18, 57, 0.24);
+      border-color: rgba(244, 63, 94, 0.35);
+      color: #FFE4E6;
+    }
+    html[data-theme="dark"] .p404-btn-redbook:hover { background: rgba(159, 18, 57, 0.38); }
+    html[data-theme="dark"] .p404-footer {
+      border-top-color: #2B362D;
+      background: rgba(27, 34, 28, 0.86);
+      color: #A3B3A4;
+    }
+    html[data-theme="dark"] .p404-footer a { color: #9BB59D; }
+    html[data-theme="dark"] .p404-footer a:hover { color: #FFFFFF; }
   </style>
 
   <script>
+    // Синхронизация темы оформления с основным сайтом
+    (function () {
+      try {
+        var saved = localStorage.getItem('atlas-theme');
+        var theme = (saved === 'dark' || saved === 'light')
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+        var metaTheme = document.querySelector('meta[name="theme-color"]');
+        if (metaTheme) metaTheme.setAttribute('content', theme === 'dark' ? '#131814' : '#7D8F7D');
+      } catch (e) {}
+    })();
+
     // Определение корня сайта (работает на GitHub Pages /WindAtlas/, кастомном домене и локально)
     (function () {
       var isFile = window.location.protocol === 'file:';

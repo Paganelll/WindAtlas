@@ -27,6 +27,7 @@
 }
 
 html {
+  color-scheme: light;
   line-height: 1.5;
   -webkit-text-size-adjust: 100%;
   tab-size: 4;
@@ -683,4 +684,288 @@ img, video {
 
 @media (min-width: 1280px) {
   .xl\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+/* 6. Кнопка переключения темы */
+.theme-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.375rem;
+  height: 2.375rem;
+  border-radius: 0.75rem;
+  background-color: rgba(243, 246, 242, 0.85);
+  border: 1px solid #D0DDD0;
+  color: #4A5D4A;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.15s ease;
+}
+.theme-toggle-btn:hover {
+  background-color: #E9EFE7;
+  border-color: #7D8F7D;
+  color: #2F3E2F;
+}
+.theme-toggle-btn:focus-visible {
+  outline: 2px solid #7D8F7D;
+  outline-offset: 2px;
+}
+.theme-toggle-btn:active {
+  transform: scale(0.95);
+}
+.theme-toggle-btn .theme-icon-sun {
+  display: none;
+}
+.theme-toggle-btn .theme-icon-moon {
+  display: block;
+}
+
+/* ==========================================================================
+   7. ТЁМНАЯ ТЕМА (Forest Sage Night) — html[data-theme="dark"]
+   ========================================================================== */
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body {
+  background-color: #131814;
+  color: #E8EFE8;
+}
+
+html[data-theme="dark"] *,
+html[data-theme="dark"] ::before,
+html[data-theme="dark"] ::after {
+  border-color: #2B362D;
+  --tw-ring-offset-color: #1B221C;
+  --tw-ring-color: rgba(140, 168, 142, 0.32);
+}
+
+/* Переключатель темы в тёмном режиме */
+html[data-theme="dark"] .theme-toggle-btn {
+  background-color: #232C24;
+  border-color: #344237;
+  color: #D7C284;
+}
+html[data-theme="dark"] .theme-toggle-btn:hover {
+  background-color: #2C382E;
+  border-color: #6B826D;
+  color: #EFE0AE;
+}
+html[data-theme="dark"] .theme-toggle-btn .theme-icon-sun {
+  display: block;
+}
+html[data-theme="dark"] .theme-toggle-btn .theme-icon-moon {
+  display: none;
+}
+
+/* Мягкое отделение контура логотипа на тёмной шапке без изменения его цветов */
+html[data-theme="dark"] #site-header img[alt="Логотип Атлас Ветра"],
+html[data-theme="dark"] #site-header svg[aria-hidden="true"]:first-of-type {
+  filter: drop-shadow(0 0 8px rgba(232, 239, 232, 0.14));
+}
+
+/* Фирменные карточки каталога */
+html[data-theme="dark"] .bird-card {
+  background-color: #1B221C;
+  border-color: #2F3B31;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.32);
+}
+html[data-theme="dark"] .bird-card:hover {
+  border-color: #4A5E4D;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.48);
+}
+html[data-theme="dark"] .bird-card-media {
+  background-color: #161C17;
+}
+html[data-theme="dark"] .bird-card-footer {
+  background-color: #4E6350;
+}
+html[data-theme="dark"] .bird-card:hover .bird-card-footer {
+  background-color: #5C735E;
+}
+
+/* Цветные бейджи статусов в тёмной теме */
+html[data-theme="dark"] a.status-pill:hover {
+  filter: brightness(1.12);
+}
+html[data-theme="dark"] .status-tone-cat1 {
+  background-color: rgba(153, 27, 27, 0.28);
+  border-color: rgba(248, 113, 113, 0.42);
+  color: #FCA5A5;
+}
+html[data-theme="dark"] .status-tone-cat1 .status-pill-dot { background-color: #F87171; }
+
+html[data-theme="dark"] .status-tone-cat2 {
+  background-color: rgba(159, 18, 57, 0.28);
+  border-color: rgba(251, 113, 133, 0.42);
+  color: #FDA4AF;
+}
+html[data-theme="dark"] .status-tone-cat2 .status-pill-dot { background-color: #FB7185; }
+
+html[data-theme="dark"] .status-tone-cat3 {
+  background-color: rgba(154, 52, 18, 0.28);
+  border-color: rgba(251, 146, 60, 0.42);
+  color: #FDBA74;
+}
+html[data-theme="dark"] .status-tone-cat3 .status-pill-dot { background-color: #FB923C; }
+
+html[data-theme="dark"] .status-tone-cat5 {
+  background-color: rgba(17, 94, 89, 0.3);
+  border-color: rgba(45, 212, 191, 0.42);
+  color: #5EEAD4;
+}
+html[data-theme="dark"] .status-tone-cat5 .status-pill-dot { background-color: #2DD4BF; }
+
+html[data-theme="dark"] .status-tone-amber {
+  background-color: rgba(146, 64, 14, 0.28);
+  border-color: rgba(251, 191, 36, 0.4);
+  color: #FCD34D;
+}
+html[data-theme="dark"] .status-tone-amber .status-pill-dot { background-color: #FBBF24; }
+
+html[data-theme="dark"] .status-tone-blue {
+  background-color: rgba(7, 89, 133, 0.3);
+  border-color: rgba(56, 189, 248, 0.4);
+  color: #7DD3FC;
+}
+html[data-theme="dark"] .status-tone-blue .status-pill-dot { background-color: #38BDF8; }
+
+html[data-theme="dark"] .status-tone-emerald {
+  background-color: rgba(6, 95, 70, 0.32);
+  border-color: rgba(52, 211, 153, 0.4);
+  color: #6EE7B7;
+}
+html[data-theme="dark"] .status-tone-emerald .status-pill-dot { background-color: #34D399; }
+
+html[data-theme="dark"] .status-tone-sage {
+  background-color: rgba(78, 99, 80, 0.32);
+  border-color: #3F5242;
+  color: #C2D4C3;
+}
+html[data-theme="dark"] .status-tone-sage .status-pill-dot { background-color: #8CA88E; }
+
+html[data-theme="dark"] .status-tone-stone {
+  background-color: rgba(87, 83, 78, 0.32);
+  border-color: #4D4A47;
+  color: #D6D3D1;
+}
+html[data-theme="dark"] .status-tone-stone .status-pill-dot { background-color: #A8A29E; }
+
+/* Подписи авторов и скроллбар */
+html[data-theme="dark"] .photo-credit a {
+  color: #9BB59D;
+  text-decoration-color: rgba(155, 181, 157, 0.45);
+}
+html[data-theme="dark"] .photo-credit a:hover {
+  color: #E8EFE8;
+}
+html[data-theme="dark"] #search-results::-webkit-scrollbar-thumb {
+  background-color: #3F5242;
+}
+
+/* Фоны и поверхности */
+html[data-theme="dark"] .bg-sage-bg { background-color: #131814; }
+html[data-theme="dark"] .bg-sage-bg\/75 { background-color: rgba(19, 24, 20, 0.78); }
+html[data-theme="dark"] .bg-sage-bg\/80 { background-color: rgba(19, 24, 20, 0.85); }
+html[data-theme="dark"] .bg-sage-bg\/90 { background-color: rgba(24, 31, 25, 0.92); }
+html[data-theme="dark"] .bg-white { background-color: #1B221C; }
+html[data-theme="dark"] .bg-white\/75 { background-color: rgba(27, 34, 28, 0.86); }
+html[data-theme="dark"] .bg-white\/90 { background-color: rgba(27, 34, 28, 0.92); }
+html[data-theme="dark"] .bg-white\/95 { background-color: rgba(21, 27, 22, 0.94); }
+html[data-theme="dark"] .bg-sage-light { background-color: #232C24; }
+html[data-theme="dark"] .bg-sage-light\/75 { background-color: rgba(35, 44, 36, 0.82); }
+html[data-theme="dark"] .bg-sage-light\/85 { background-color: rgba(35, 44, 36, 0.9); }
+html[data-theme="dark"] .bg-sage-cardBorder { background-color: #3B4B3E; }
+html[data-theme="dark"] .bg-sage-bar { background-color: #5C745F; }
+html[data-theme="dark"] .bg-sage-bar\/85 { background-color: rgba(105, 134, 108, 0.9); }
+html[data-theme="dark"] .bg-sage-dark\/70 { background-color: rgba(15, 20, 16, 0.84); }
+html[data-theme="dark"] .bg-rose-50 { background-color: rgba(159, 18, 57, 0.24); }
+html[data-theme="dark"] .bg-rose-50\/90 { background-color: rgba(159, 18, 57, 0.24); }
+html[data-theme="dark"] .bg-rose-600 { background-color: #F43F5E; }
+html[data-theme="dark"] .bg-emerald-50\/90 { background-color: rgba(6, 95, 70, 0.26); }
+html[data-theme="dark"] .bg-emerald-600 { background-color: #10B981; }
+
+/* Градиент баннера Красной книги */
+html[data-theme="dark"] .from-rose-50\/90 {
+  --tw-gradient-from: rgba(136, 19, 55, 0.28);
+  --tw-gradient-to: rgba(136, 19, 55, 0);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+html[data-theme="dark"] .via-white {
+  --tw-gradient-to: rgba(27, 34, 28, 0);
+  --tw-gradient-stops: var(--tw-gradient-from), #1B221C, var(--tw-gradient-to);
+}
+html[data-theme="dark"] .to-sage-light\/70 {
+  --tw-gradient-to: rgba(35, 44, 36, 0.85);
+}
+
+/* Рамки и разделители */
+html[data-theme="dark"] .border-sage-border { border-color: #2B362D; }
+html[data-theme="dark"] .border-sage-border\/60 { border-color: rgba(43, 54, 45, 0.72); }
+html[data-theme="dark"] .border-sage-border\/70 { border-color: rgba(43, 54, 45, 0.8); }
+html[data-theme="dark"] .border-sage-border\/75 { border-color: rgba(43, 54, 45, 0.85); }
+html[data-theme="dark"] .border-sage-border\/80 { border-color: rgba(43, 54, 45, 0.9); }
+html[data-theme="dark"] .border-sage-cardBorder { border-color: #344237; }
+html[data-theme="dark"] .border-sage-bar { border-color: #6B846E; }
+html[data-theme="dark"] .border-l-sage-bar { border-left-color: #6B846E; }
+html[data-theme="dark"] .divide-sage-border\/60 > :not([hidden]) ~ :not([hidden]) { border-color: rgba(43, 54, 45, 0.8); }
+html[data-theme="dark"] .border-rose-200 { border-color: rgba(244, 63, 94, 0.35); }
+html[data-theme="dark"] .border-rose-200\/80 { border-color: rgba(244, 63, 94, 0.32); }
+html[data-theme="dark"] .border-emerald-200 { border-color: rgba(52, 211, 153, 0.35); }
+html[data-theme="dark"] .border-amber-200\/90 { border-color: rgba(251, 191, 36, 0.35); }
+
+/* Типографика и цвета текста */
+html[data-theme="dark"] .text-sage-dark { color: #E8EFE8; }
+html[data-theme="dark"] .text-sage-muted { color: #A3B3A4; }
+html[data-theme="dark"] .text-sage-muted\/70 { color: rgba(163, 179, 164, 0.72); }
+html[data-theme="dark"] .text-sage-muted\/75 { color: rgba(163, 179, 164, 0.78); }
+html[data-theme="dark"] .text-sage-muted\/85 { color: rgba(163, 179, 164, 0.88); }
+html[data-theme="dark"] .text-sage-muted\/90 { color: rgba(163, 179, 164, 0.92); }
+html[data-theme="dark"] .text-sage-accent { color: #9BB59D; }
+html[data-theme="dark"] .text-sage-bar { color: #8CA88E; }
+html[data-theme="dark"] .text-sage-bar\/70 { color: rgba(140, 168, 142, 0.72); }
+html[data-theme="dark"] .text-rose-700 { color: #FDA4AF; }
+html[data-theme="dark"] .text-rose-800 { color: #FECDD3; }
+html[data-theme="dark"] .text-rose-900 { color: #FFE4E6; }
+html[data-theme="dark"] .text-emerald-700 { color: #6EE7B7; }
+html[data-theme="dark"] .text-emerald-900 { color: #A7F3D0; }
+html[data-theme="dark"] .text-amber-700 { color: #FCD34D; }
+html[data-theme="dark"] .decoration-sage-bar\/60 { text-decoration-color: rgba(140, 168, 142, 0.55); }
+
+/* Тени в тёмной теме */
+html[data-theme="dark"] .shadow-sm {
+  --tw-shadow: 0 2px 6px 0 rgba(0, 0, 0, 0.28);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+html[data-theme="dark"] .shadow-md {
+  --tw-shadow: 0 6px 14px -2px rgba(0, 0, 0, 0.38), 0 2px 6px -2px rgba(0, 0, 0, 0.3);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+html[data-theme="dark"] .shadow-xl {
+  --tw-shadow: 0 20px 30px -6px rgba(0, 0, 0, 0.52), 0 8px 14px -6px rgba(0, 0, 0, 0.42);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+/* Состояния hover / focus / group-hover / placeholder / selection в тёмной теме */
+html[data-theme="dark"] .hover\:bg-sage-light:hover { background-color: #28332A; }
+html[data-theme="dark"] .hover\:bg-sage-light\/80:hover { background-color: rgba(40, 51, 42, 0.9); }
+html[data-theme="dark"] .hover\:bg-sage-border\/75:hover { background-color: #313E33; }
+html[data-theme="dark"] .hover\:bg-sage-barHover:hover { background-color: #6B846E; }
+html[data-theme="dark"] .hover\:bg-sage-bar\/60:hover { background-color: rgba(140, 168, 142, 0.65); }
+html[data-theme="dark"] .hover\:bg-rose-50:hover { background-color: rgba(159, 18, 57, 0.3); }
+html[data-theme="dark"] .hover\:bg-rose-100\/80:hover { background-color: rgba(159, 18, 57, 0.4); }
+html[data-theme="dark"] .hover\:bg-emerald-100\/80:hover { background-color: rgba(6, 95, 70, 0.42); }
+html[data-theme="dark"] .focus\:bg-white:focus { background-color: #212A22; }
+html[data-theme="dark"] .focus\:border-sage-bar:focus { border-color: #7D9A80; }
+html[data-theme="dark"] .hover\:border-sage-bar:hover { border-color: #6B846E; }
+html[data-theme="dark"] .focus\:ring-sage-bar\/20:focus { --tw-ring-color: rgba(140, 168, 142, 0.28); }
+html[data-theme="dark"] .hover\:text-sage-dark:hover { color: #FFFFFF; }
+html[data-theme="dark"] .hover\:text-rose-900:hover { color: #FFE4E6; }
+html[data-theme="dark"] .group:hover .group-hover\:text-sage-accent { color: #B4CCB6; }
+html[data-theme="dark"] .placeholder\:text-sage-muted\/75::placeholder { color: rgba(163, 179, 164, 0.65); }
+html[data-theme="dark"] .selection\:bg-sage-bar *::selection,
+html[data-theme="dark"] .selection\:bg-sage-bar::selection { background-color: #5C745F; }
+html[data-theme="dark"] .hover\:shadow-md:hover {
+  --tw-shadow: 0 8px 18px -2px rgba(0, 0, 0, 0.45), 0 3px 8px -2px rgba(0, 0, 0, 0.35);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
