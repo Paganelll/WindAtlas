@@ -329,6 +329,13 @@
         .replace(/^-+|-+$/g, '');
     }
 
+    function normalizeSearchText(str) {
+      return String(str || '')
+        .normalize('NFC')
+        .toLowerCase()
+        .replace(/ё/g, 'е');
+    }
+
     function pluralWord(n, one, few, many) {
       const mod10 = n % 10;
       const mod100 = n % 100;
@@ -2175,6 +2182,20 @@
         ]
       },
       'anas-falcata': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/f/ff/Falcated_Duck_3.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Falcated_Duck_3.jpg/960px-Falcated_Duck_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самец',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Falcated_Duck_3.jpg" target="_blank" rel="noopener noreferrer">Amaury Laporte</a>, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer">CC BY 2.0</a>, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/a/ac/Falcated_Duck_%28Anas_falcata%29_RWD3.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Falcated_Duck_%28Anas_falcata%29_RWD3.jpg/960px-Falcated_Duck_%28Anas_falcata%29_RWD3.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самка',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Falcated_Duck_(Anas_falcata)_RWD3.jpg" target="_blank" rel="noopener noreferrer">Dick Daniels (http://theworldbirds.org/)</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гусеобразные / Утиные.',
         status: 'МСОП (NT — близкий к уязвимому положению) | КК РФ (Региональные)',
         ecoRole: 'Растительноядная речная утка озер и речных пойм Сибири и Дальнего Востока.',
@@ -2201,6 +2222,14 @@
         ]
       },
       'anas-strepera': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/2/21/Anas_strepera_M_F.JPG',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Anas_strepera_M_F.JPG/960px-Anas_strepera_M_F.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самец (слева) и самка (справа)',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Anas_strepera_M_F.JPG" target="_blank" rel="noopener noreferrer">Mykola Swarnyk</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гусеобразные / Утиные.',
         status: 'МСОП (LC — вызывающий наименьшие опасения) | ОБЪЕКТ ОХОТЫ',
         ecoRole: 'Фитофаг и потребитель водных беспозвоночных степных и лесостепных водоемов; важный элемент пищевых цепей.',
@@ -2227,6 +2256,20 @@
         ]
       },
       'anas-formosa': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/9/9d/Sibirionetta_formosa_03.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Sibirionetta_formosa_03.jpg/960px-Sibirionetta_formosa_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самец',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Sibirionetta_formosa_03.jpg" target="_blank" rel="noopener noreferrer">Sun Jiao (Interaccoonale)</a>, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/3/39/Wiki-tomoe-mesu.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Wiki-tomoe-mesu.jpg/960px-Wiki-tomoe-mesu.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самка',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Wiki-tomoe-mesu.jpg" target="_blank" rel="noopener noreferrer">Tokumi</a>, Copyrighted free use, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гусеобразные / Утиные.',
         status: 'МСОП (LC — вызывающий наименьшие опасения) | КК РФ (Региональные)',
         ecoRole: 'Всеядная мелкая утка тундровых и таежных водоемов Восточной Сибири; важная добыча северных хищников.',
@@ -2253,6 +2296,20 @@
         ]
       },
       'anas-crecca': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/3/39/Common_Teal_Male_%288602525826%29.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Common_Teal_Male_%288602525826%29.jpg/960px-Common_Teal_Male_%288602525826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самец',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Common_Teal_Male_(8602525826).jpg" target="_blank" rel="noopener noreferrer">Koshy Koshy from Faridabad, Haryana, India</a>, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer">CC BY 2.0</a>, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/d/dd/Krickente.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Krickente.jpg/960px-Krickente.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самка',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Krickente.jpg" target="_blank" rel="noopener noreferrer">FokusNatur</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гусеобразные / Утиные.',
         status: 'МСОП (LC — вызывающий наименьшие опасения) | ОБЪЕКТ ОХОТЫ',
         ecoRole: 'Всеядная мелкая утка пресноводных водоемов; массовый объект питания пернатых и наземных хищников (болотный лунь, ястреб, лисица, норка).',
@@ -2279,6 +2336,20 @@
         ]
       },
       'anas-carolinensis': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/0/07/Green-winged_Teal%2C_Port_Aransas%2C_Texas.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Green-winged_Teal%2C_Port_Aransas%2C_Texas.jpg/330px-Green-winged_Teal%2C_Port_Aransas%2C_Texas.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самец',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Green-winged_Teal,_Port_Aransas,_Texas.jpg" target="_blank" rel="noopener noreferrer">Alan D. Wilson</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5" target="_blank" rel="noopener noreferrer">CC BY-SA 2.5</a>, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/b/b4/Green-winged_teal_in_Central_Park_%2854312%29.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Green-winged_teal_in_Central_Park_%2854312%29.jpg/960px-Green-winged_teal_in_Central_Park_%2854312%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самка',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Green-winged_teal_in_Central_Park_(54312).jpg" target="_blank" rel="noopener noreferrer">Rhododendrites</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гусеобразные / Утиные.',
         status: 'МСОП (LC — вызывающий наименьшие опасения) | ЗАЛЁТНЫЙ ВИД',
         ecoRole: 'Всеядная мелкая утка пресноводных и прибрежных болот Северной Америки.',
@@ -2305,6 +2376,20 @@
         ]
       },
       'anas-platyrhynchos': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/0/07/Anas_platyrhynchos_in_Montreal%2C_Canada.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Anas_platyrhynchos_in_Montreal%2C_Canada.jpg/960px-Anas_platyrhynchos_in_Montreal%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самец',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_in_Montreal,_Canada.jpg" target="_blank" rel="noopener noreferrer">Wilfredo Rodríguez (Wilfredor)</a>, CC0, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/7/72/Anas_platyrhynchos_%28Female%29_in_Locarno.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Anas_platyrhynchos_%28Female%29_in_Locarno.jpg/960px-Anas_platyrhynchos_%28Female%29_in_Locarno.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самка',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_(Female)_in_Locarno.jpg" target="_blank" rel="noopener noreferrer">Commonists</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гусеобразные / Утиные.',
         status: 'МСОП (LC — вызывающий наименьшие опасения) | ОБЪЕКТ ОХОТЫ',
         ecoRole: 'Самая массовая и экологически пластичная речная утка; важный потребитель водных растений и беспозвоночных, кормовая база хищников.',
@@ -2331,6 +2416,13 @@
         ]
       },
       'anas-poecilorhyncha': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/f/f5/Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg/960px-Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg" target="_blank" rel="noopener noreferrer">Timothy A. Gonsalves</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гусеобразные / Утиные.',
         status: 'МСОП (LC — вызывающий наименьшие опасения) | ЗАЛЁТНЫЙ ВИД',
         ecoRole: 'Крупная растительноядная речная утка пресноводных водоемов и рисовых полей Южной Азии.',
@@ -2357,6 +2449,13 @@
         ]
       },
       'anas-zonorhyncha': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/6/6a/Spot-billed_duck_at_Expo%E2%80%9970_Commemorative_Park_in_Osaka%2C_November_2015_II.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Spot-billed_duck_at_Expo%E2%80%9970_Commemorative_Park_in_Osaka%2C_November_2015_II.jpg/960px-Spot-billed_duck_at_Expo%E2%80%9970_Commemorative_Park_in_Osaka%2C_November_2015_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Spot-billed_duck_at_Expo%E2%80%9970_Commemorative_Park_in_Osaka,_November_2015_II.jpg" target="_blank" rel="noopener noreferrer">Photo by Laitche</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гусеобразные / Утиные.',
         status: 'МСОП (LC — вызывающий наименьшие опасения) | КК РФ (Региональные) | ОБЪЕКТ ОХОТЫ',
         ecoRole: 'Крупная всеядная речная утка пресноводных водоемов и речных пойм Восточной Азии.',
@@ -2383,6 +2482,20 @@
         ]
       },
       'anas-acuta': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/e/ee/Northern_pintail_drake_in_flight_at_Llano_Seco-2961.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Northern_pintail_drake_in_flight_at_Llano_Seco-2961.jpg/960px-Northern_pintail_drake_in_flight_at_Llano_Seco-2961.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самец',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Northern_pintail_drake_in_flight_at_Llano_Seco-2961.jpg" target="_blank" rel="noopener noreferrer">Frank Schulenburg</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/a/a1/Female_northern_pintail_in_flight-1827.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Female_northern_pintail_in_flight-1827.jpg/960px-Female_northern_pintail_in_flight-1827.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самка',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Female_northern_pintail_in_flight-1827.jpg" target="_blank" rel="noopener noreferrer">Frank Schulenburg</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гусеобразные / Утиные.',
         status: 'МСОП (LC — вызывающий наименьшие опасения) | ОБЪЕКТ ОХОТЫ',
         ecoRole: 'Всеядная дальнемигрирующая речная утка северных и степных водоемов; важный объект питания хищников.',
@@ -2409,6 +2522,20 @@
         ]
       },
       'anas-querquedula': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/b/b7/Garganey_%28_Anas_querquedula_%29_Drake_..._South_Yorkshire_%2853695451967%29.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Garganey_%28_Anas_querquedula_%29_Drake_..._South_Yorkshire_%2853695451967%29.jpg/960px-Garganey_%28_Anas_querquedula_%29_Drake_..._South_Yorkshire_%2853695451967%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самец',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Garganey_(_Anas_querquedula_)_Drake_..._South_Yorkshire_(53695451967).jpg" target="_blank" rel="noopener noreferrer">peterichman</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener noreferrer">CC BY-SA 2.0</a>, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/1/16/Anas_querquedula%2C_Hong_Kong_1.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Anas_querquedula%2C_Hong_Kong_1.jpg/960px-Anas_querquedula%2C_Hong_Kong_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самка',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Anas_querquedula,_Hong_Kong_1.jpg" target="_blank" rel="noopener noreferrer">Frankie Chu from Hong Kong香港</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener noreferrer">CC BY-SA 2.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гусеобразные / Утиные.',
         status: 'МСОП (LC — вызывающий наименьшие опасения) | ОБЪЕКТ ОХОТЫ',
         ecoRole: 'Всеядная мелкая утка открытых пресных водоемов; активный потребитель водных беспозвоночных и семян.',
@@ -2435,6 +2562,20 @@
         ]
       },
       'anas-clypeata': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/4/44/Male_northern_shoveler_in_flight-0208.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Male_northern_shoveler_in_flight-0208.jpg/960px-Male_northern_shoveler_in_flight-0208.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самец',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Male_northern_shoveler_in_flight-0208.jpg" target="_blank" rel="noopener noreferrer">Frank Schulenburg</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/d/d1/Female_northern_sheveler_%28Spatula_clypeata%29_in_Algeria.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Female_northern_sheveler_%28Spatula_clypeata%29_in_Algeria.jpg/960px-Female_northern_sheveler_%28Spatula_clypeata%29_in_Algeria.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самка',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Female_northern_sheveler_(Spatula_clypeata)_in_Algeria.jpg" target="_blank" rel="noopener noreferrer">aissadjamelfilali</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гусеобразные / Утиные.',
         status: 'МСОП (LC — вызывающий наименьшие опасения) | ОБЪЕКТ ОХОТЫ',
         ecoRole: 'Специализированный фильтратор планктона и мелких беспозвоночных мелководных пресных и солоноватых озер.',
@@ -2461,6 +2602,13 @@
         ]
       },
       'marmaronetta-angustirostris': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/e/ec/Marmaronetta_angustirostris_qtl1.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Marmaronetta_angustirostris_qtl1.jpg/960px-Marmaronetta_angustirostris_qtl1.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Marmaronetta_angustirostris_qtl1.jpg" target="_blank" rel="noopener noreferrer">Quartl</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гусеобразные / Утиные.',
         status: 'КК РФ (Кат. 1) | МСОП (NT — близкий к уязвимому положению)',
         ecoRole: 'Редкая всеядная утка пересыхающих степных и полупустынных водоемов; занимает промежуточное положение между речными и нырковыми утками.',
@@ -2487,6 +2635,20 @@
         ]
       },
       'netta-rufina': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/5/50/Netta_rufina_%28Red-crested_Pochard%29_Male%2C_London_Wetland_Centre_-_Diliff.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Netta_rufina_%28Red-crested_Pochard%29_Male%2C_London_Wetland_Centre_-_Diliff.jpg/960px-Netta_rufina_%28Red-crested_Pochard%29_Male%2C_London_Wetland_Centre_-_Diliff.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самец',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Netta_rufina_(Red-crested_Pochard)_Male,_London_Wetland_Centre_-_Diliff.jpg" target="_blank" rel="noopener noreferrer">Diliff</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/e/e5/Red-crested_Pochard_by_Tisha_Mukherjee_06.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Red-crested_Pochard_by_Tisha_Mukherjee_06.jpg/960px-Red-crested_Pochard_by_Tisha_Mukherjee_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самка',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Red-crested_Pochard_by_Tisha_Mukherjee_06.jpg" target="_blank" rel="noopener noreferrer">Tisha Mukherjee</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гусеобразные / Утиные.',
         status: 'МСОП (LC — вызывающий наименьшие опасения) | КК РФ (Региональные) | ОБЪЕКТ ОХОТЫ',
         ecoRole: 'Крупный растительноядный нырок степных и южных озер; специализированный потребитель харовых водорослей и подводных макрофитов.',
@@ -2513,6 +2675,20 @@
         ]
       },
       'aythya-ferina': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/b/b1/Common_Pochard_2025_11_11_09.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Common_Pochard_2025_11_11_09.jpg/960px-Common_Pochard_2025_11_11_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самец',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Common_Pochard_2025_11_11_09.jpg" target="_blank" rel="noopener noreferrer">Alexis Lours</a>, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/3/39/Common_Pochard_2026_04_06_15.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Common_Pochard_2026_04_06_15.jpg/960px-Common_Pochard_2026_04_06_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самка',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Common_Pochard_2026_04_06_15.jpg" target="_blank" rel="noopener noreferrer">Alexis Lours</a>, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гусеобразные / Утиные.',
         status: 'МСОП (VU — уязвимый вид) | ОБЪЕКТ ОХОТЫ',
         ecoRole: 'Всеядный нырок пресных и солоноватых водоемов; важный потребитель погруженных водных растений, моллюсков и личинок хирономид.',
@@ -2539,6 +2715,20 @@
         ]
       },
       'aythya-valisineria': {
+        images: [
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/2/26/Canvasback_oakley_street_2.2.25_DSC_4163-topaz-rawdenoise.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Canvasback_oakley_street_2.2.25_DSC_4163-topaz-rawdenoise.jpg/960px-Canvasback_oakley_street_2.2.25_DSC_4163-topaz-rawdenoise.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самец',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Canvasback_oakley_street_2.2.25_DSC_4163-topaz-rawdenoise.jpg" target="_blank" rel="noopener noreferrer">lwolfartist</a>, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer">CC BY 2.0</a>, via Wikimedia Commons'
+          },
+          {
+            src: 'https://upload.wikimedia.org/wikipedia/commons/8/86/Canvasback_oakley_street_2.2.25_DSC_4311-topaz-rawdenoise.jpg',
+            fallback: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Canvasback_oakley_street_2.2.25_DSC_4311-topaz-rawdenoise.jpg/960px-Canvasback_oakley_street_2.2.25_DSC_4311-topaz-rawdenoise.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail',
+            caption: 'Самка',
+            creditHtml: '<a href="https://commons.wikimedia.org/wiki/File:Canvasback_oakley_street_2.2.25_DSC_4311-topaz-rawdenoise.jpg" target="_blank" rel="noopener noreferrer">lwolfartist</a>, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer">CC BY 2.0</a>, via Wikimedia Commons'
+          }
+        ],
         taxonomyExtra: 'Гусеобразные / Утиные.',
         status: 'МСОП (LC — вызывающий наименьшие опасения) | ЗАЛЁТНЫЙ ВИД',
         ecoRole: 'Крупнейший представитель рода нырков (Aythya); специализированный потребитель подземных клубней водных растений и донных моллюсков Северной Америки.',
@@ -4217,8 +4407,8 @@ S|Ржавчатый трупиал|Euphagus carolinus
             id,
             ru,
             lat,
-            ruLower: ru.toLowerCase(),
-            latLower: lat.toLowerCase(),
+            ruLower: normalizeSearchText(ru),
+            latLower: normalizeSearchText(lat),
             familyRu: currentFamily.ru
           });
         }
@@ -5198,7 +5388,7 @@ S|Ржавчатый трупиал|Euphagus carolinus
       };
 
       const renderResults = (query) => {
-        const q = query.trim().toLowerCase();
+        const q = normalizeSearchText(query.trim());
         if (clearBtn) clearBtn.classList.toggle('hidden', q.length === 0);
 
         if (!q) {
