@@ -1,0 +1,80 @@
+========================================================================
+АТЛАС ВЕТРА — ШАБЛОН ССЫЛОК НА ФОТО (СЕМЕЙСТВО ФАЗАНОВЫЕ / PHASIANIDAE)
+========================================================================
+Инструкция по заполнению:
+1. В поле «HTML:» вставляйте код картинки с Wikimedia Commons (кнопка «Use this file on the web» → HTML).
+2. В поле «Автор:» вставляйте строку с автором и лицензией (HTML-вариант со ссылками).
+3. Поле «Подпись:» можно менять (например: Самец, Самка, Летний наряд, Зимний наряд, Молодая птица) или оставить пустым, если подпись кадру не нужна.
+4. Первое фото в списке вида автоматически станет его обложкой на карточке в каталоге и в «Красной книге».
+5. Лишние блоки «Фото 2» можно удалять или, наоборот, дописывать «Фото 3» по тому же образцу.
+(Дикуша / Falcipennis falcipennis уже добавлена на сайт.)
+
+
+
+========================================================================
+10. Азиатский кеклик (Alectoris chukar) [id: alectoris-chukar]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B5%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8.jpg" title="Максат79, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="449" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%D0%9A%D0%B5%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8.jpg/960px-%D0%9A%D0%B5%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%D0%9A%D0%B5%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8.jpg/330px-%D0%9A%D0%B5%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%D0%9A%D0%B5%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8.jpg/960px-%D0%9A%D0%B5%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%D0%9A%D0%B5%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8.jpg/1280px-%D0%9A%D0%B5%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/%D0%9A%D0%B5%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8.jpg/3840px-%D0%9A%D0%B5%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Два кеклика. Кендерли-Каясанская государственная заповедная зона: Каракиянский район, Мангистауская область, Казахстан."></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B5%D0%BA%D0%BB%D0%B8%D0%BA%D0%B8.jpg">Максат79</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+11. Серая куропатка (Perdix perdix) [id: perdix-perdix]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: https://inaturalist-open-data.s3.amazonaws.com/photos/337416042/large.jpeg
+Автор: (с) Julia Moning, некоторые права защищены (CC BY), via INaturalist ((с) Julia Moning, некоторые права защищены (CC BY), via INaturalist (https://www.inaturalist.org/photos/337416042?size=large)
+
+
+========================================================================
+12. Бородатая (даурская) куропатка (Perdix dauurica) [id: perdix-dauurica]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Perdix_dauurica_228988318.jpg" title="Griha Hasanov, CC BY 4.0, via Wikimedia Commons"><img width="600" height="443" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Perdix_dauurica_228988318.jpg/960px-Perdix_dauurica_228988318.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Perdix_dauurica_228988318.jpg/330px-Perdix_dauurica_228988318.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Perdix_dauurica_228988318.jpg/960px-Perdix_dauurica_228988318.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Perdix_dauurica_228988318.jpg/1280px-Perdix_dauurica_228988318.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Perdix dauurica 228988318"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Perdix_dauurica_228988318.jpg">Griha Hasanov</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+13. Немой (японский) перепел (Coturnix japonica) [id: coturnix-japonica]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Japanese_Quail.jpg" title="Ingrid Taylar, CC BY 2.0, via Wikimedia Commons"><img width="486" height="600" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Japanese_Quail.jpg/500px-Japanese_Quail.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Japanese_Quail.jpg/250px-Japanese_Quail.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 250w, https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Japanese_Quail.jpg/500px-Japanese_Quail.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Japanese_Quail.jpg/960px-Japanese_Quail.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w" sizes="auto" loading="lazy" alt="Japanese Quail"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Japanese_Quail.jpg">Ingrid Taylar</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Adlut_Coturnix_japonica2015.jpg" title="メルビル, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="450" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Adlut_Coturnix_japonica2015.jpg/960px-Adlut_Coturnix_japonica2015.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Adlut_Coturnix_japonica2015.jpg/330px-Adlut_Coturnix_japonica2015.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Adlut_Coturnix_japonica2015.jpg/960px-Adlut_Coturnix_japonica2015.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Adlut_Coturnix_japonica2015.jpg/1280px-Adlut_Coturnix_japonica2015.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Adlut Coturnix japonica2015"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Adlut_Coturnix_japonica2015.jpg">メルビル</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+14. Перепел (Coturnix coturnix) [id: coturnix-coturnix]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Common_Quail_(Coturnix_coturnix)_captive_specimen_..._(51594461807).jpg" title="Bernard DUPONT from FRANCE, CC BY-SA 2.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Common_Quail_%28Coturnix_coturnix%29_captive_specimen_..._%2851594461807%29.jpg/960px-Common_Quail_%28Coturnix_coturnix%29_captive_specimen_..._%2851594461807%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Common_Quail_%28Coturnix_coturnix%29_captive_specimen_..._%2851594461807%29.jpg/330px-Common_Quail_%28Coturnix_coturnix%29_captive_specimen_..._%2851594461807%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Common_Quail_%28Coturnix_coturnix%29_captive_specimen_..._%2851594461807%29.jpg/960px-Common_Quail_%28Coturnix_coturnix%29_captive_specimen_..._%2851594461807%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Common_Quail_%28Coturnix_coturnix%29_captive_specimen_..._%2851594461807%29.jpg/1280px-Common_Quail_%28Coturnix_coturnix%29_captive_specimen_..._%2851594461807%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Common_Quail_%28Coturnix_coturnix%29_captive_specimen_..._%2851594461807%29.jpg/3840px-Common_Quail_%28Coturnix_coturnix%29_captive_specimen_..._%2851594461807%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Common Quail (Coturnix coturnix) captive specimen ... (51594461807)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Common_Quail_(Coturnix_coturnix)_captive_specimen_..._(51594461807).jpg">Bernard DUPONT from FRANCE</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Common_Quail_-_Female.jpg" title="Hafiz Issadeen (YIM Hafiz), Dharga Town, Sri Lanka (https://www.flickr.com/photos/yimhafiz/), CC BY 2.0, via Wikimedia Commons"><img width="400" height="600" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Common_Quail_-_Female.jpg/500px-Common_Quail_-_Female.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Common_Quail_-_Female.jpg/250px-Common_Quail_-_Female.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 250w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Common_Quail_-_Female.jpg/330px-Common_Quail_-_Female.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Common_Quail_-_Female.jpg/500px-Common_Quail_-_Female.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Common_Quail_-_Female.jpg/960px-Common_Quail_-_Female.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w" sizes="auto" loading="lazy" alt="Common Quail - Female"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Common_Quail_-_Female.jpg">Hafiz Issadeen (YIM Hafiz), Dharga Town, Sri Lanka (https://www.flickr.com/photos/yimhafiz/)</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons
+
+
+========================================================================
+15. Фазан (Phasianus colchicus) [id: phasianus-colchicus]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Common_Pheasant_RWD2.jpg" title="DickDaniels (http://theworldbirds.org/), CC BY-SA 3.0, via Wikimedia Commons"><img width="600" height="450" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Common_Pheasant_RWD2.jpg/960px-Common_Pheasant_RWD2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Common_Pheasant_RWD2.jpg/330px-Common_Pheasant_RWD2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Common_Pheasant_RWD2.jpg/960px-Common_Pheasant_RWD2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Common_Pheasant_RWD2.jpg/1280px-Common_Pheasant_RWD2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Common Pheasant RWD2"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Common_Pheasant_RWD2.jpg">DickDaniels (http://theworldbirds.org/)</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Common_pheasant_(Phasianus_colchicus)_female.jpg" title="Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Common_pheasant_%28Phasianus_colchicus%29_female.jpg/960px-Common_pheasant_%28Phasianus_colchicus%29_female.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Common_pheasant_%28Phasianus_colchicus%29_female.jpg/330px-Common_pheasant_%28Phasianus_colchicus%29_female.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Common_pheasant_%28Phasianus_colchicus%29_female.jpg/960px-Common_pheasant_%28Phasianus_colchicus%29_female.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Common_pheasant_%28Phasianus_colchicus%29_female.jpg/1280px-Common_pheasant_%28Phasianus_colchicus%29_female.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Common pheasant (Phasianus colchicus) female"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Common_pheasant_(Phasianus_colchicus)_female.jpg">Charles J. Sharp</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons

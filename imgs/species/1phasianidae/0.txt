@@ -1,0 +1,16 @@
+========================================================================
+АТЛАС ВЕТРА — ШАБЛОН ССЫЛОК НА ФОТО (СЕМЕЙСТВО ФАЗАНОВЫЕ / PHASIANIDAE)
+========================================================================
+Инструкция по заполнению:
+1. В поле «HTML:» вставляйте код картинки с Wikimedia Commons (кнопка «Use this file on the web» → HTML).
+2. В поле «Автор:» вставляйте строку с автором и лицензией (HTML-вариант со ссылками).
+3. Поле «Подпись:» можно менять (например: Самец, Самка, Летний наряд, Зимний наряд, Молодая птица) или оставить пустым, если подпись кадру не нужна.
+4. Первое фото в списке вида автоматически станет его обложкой на карточке в каталоге и в «Красной книге».
+5. Лишние блоки «Фото 2» можно удалять или, наоборот, дописывать «Фото 3» по тому же образцу.
+(Дикуша / Falcipennis falcipennis уже добавлена на сайт.)
+
+------------------------------------------------------------------------
+=== ОБЛОЖКА СЕМЕЙСТВА: Фазановые (Phasianidae) [id: phasianidae] ===
+(необязательно — если хотите сразу поставить обложку на страницу отряда)
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Tetrao_urogallus,_Glenfeshie,_Scotland_1.jpg" title="Simon Bailey, CC BY 2.0, via Wikimedia Commons"><img width="600" height="454" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tetrao_urogallus%2C_Glenfeshie%2C_Scotland_1.jpg/960px-Tetrao_urogallus%2C_Glenfeshie%2C_Scotland_1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tetrao_urogallus%2C_Glenfeshie%2C_Scotland_1.jpg/330px-Tetrao_urogallus%2C_Glenfeshie%2C_Scotland_1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tetrao_urogallus%2C_Glenfeshie%2C_Scotland_1.jpg/960px-Tetrao_urogallus%2C_Glenfeshie%2C_Scotland_1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tetrao_urogallus%2C_Glenfeshie%2C_Scotland_1.jpg/1280px-Tetrao_urogallus%2C_Glenfeshie%2C_Scotland_1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Tetrao urogallus, Glenfeshie, Scotland 1"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Tetrao_urogallus,_Glenfeshie,_Scotland_1.jpg">Simon Bailey</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons

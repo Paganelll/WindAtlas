@@ -1,0 +1,127 @@
+========================================================================
+АТЛАС ВЕТРА — ШАБЛОН ССЫЛОК НА ФОТО (СЕМЕЙСТВО ФАЗАНОВЫЕ / PHASIANIDAE)
+========================================================================
+Инструкция по заполнению:
+1. В поле «HTML:» вставляйте код картинки с Wikimedia Commons (кнопка «Use this file on the web» → HTML).
+2. В поле «Автор:» вставляйте строку с автором и лицензией (HTML-вариант со ссылками).
+3. Поле «Подпись:» можно менять (например: Самец, Самка, Летний наряд, Зимний наряд, Молодая птица) или оставить пустым, если подпись кадру не нужна.
+4. Первое фото в списке вида автоматически станет его обложкой на карточке в каталоге и в «Красной книге».
+5. Лишние блоки «Фото 2» можно удалять или, наоборот, дописывать «Фото 3» по тому же образцу.
+(Дикуша / Falcipennis falcipennis уже добавлена на сайт.)
+
+------------------------------------------------------------------------
+=== ОБЛОЖКА СЕМЕЙСТВА: Фазановые (Phasianidae) [id: phasianidae] ===
+(необязательно — если хотите сразу поставить обложку на страницу отряда)
+HTML: 
+Автор: 
+
+
+========================================================================
+1. Белая куропатка (Lagopus lagopus) [id: lagopus-lagopus]
+========================================================================
+[Фото 1]
+Подпись: Переходный наряд (самец)
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Willow_Ptarmigan-_George_C._Wood_resize_(16273373035).jpg" title="Bering Land Bridge National Preserve, CC BY-SA 2.0, via Wikimedia Commons"><img width="600" height="450" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Willow_Ptarmigan-_George_C._Wood_resize_%2816273373035%29.jpg/960px-Willow_Ptarmigan-_George_C._Wood_resize_%2816273373035%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Willow_Ptarmigan-_George_C._Wood_resize_%2816273373035%29.jpg/330px-Willow_Ptarmigan-_George_C._Wood_resize_%2816273373035%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Willow_Ptarmigan-_George_C._Wood_resize_%2816273373035%29.jpg/960px-Willow_Ptarmigan-_George_C._Wood_resize_%2816273373035%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Willow_Ptarmigan-_George_C._Wood_resize_%2816273373035%29.jpg/1280px-Willow_Ptarmigan-_George_C._Wood_resize_%2816273373035%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Willow Ptarmigan- George C. Wood resize (16273373035)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Willow_Ptarmigan-_George_C._Wood_resize_(16273373035).jpg">Bering Land Bridge National Preserve</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Летний наряд (самка)
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Lagopus_lagopus_-_adult_(Denali,_2010).jpg" title="Yathin S Krishnappa, CC BY-SA 3.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Lagopus_lagopus_-_adult_%28Denali%2C_2010%29.jpg/960px-Lagopus_lagopus_-_adult_%28Denali%2C_2010%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Lagopus_lagopus_-_adult_%28Denali%2C_2010%29.jpg/330px-Lagopus_lagopus_-_adult_%28Denali%2C_2010%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Lagopus_lagopus_-_adult_%28Denali%2C_2010%29.jpg/960px-Lagopus_lagopus_-_adult_%28Denali%2C_2010%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Lagopus_lagopus_-_adult_%28Denali%2C_2010%29.jpg/1280px-Lagopus_lagopus_-_adult_%28Denali%2C_2010%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Lagopus lagopus - adult (Denali, 2010)"></a>
+Автор:  <a href="https://commons.wikimedia.org/wiki/File:Lagopus_lagopus_-_adult_(Denali,_2010).jpg">Yathin S Krishnappa</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+
+[Фото 3 — при желании]
+Подпись: Зимний наряд
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Willow_ptarmigan_winter_plumage.png" title="Colin Canterbury/USFWS, Public domain, via Wikimedia Commons"><img width="600" height="480" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Willow_ptarmigan_winter_plumage.png/960px-Willow_ptarmigan_winter_plumage.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Willow_ptarmigan_winter_plumage.png/330px-Willow_ptarmigan_winter_plumage.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Willow_ptarmigan_winter_plumage.png/960px-Willow_ptarmigan_winter_plumage.png?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w" sizes="auto" loading="lazy" alt="Willow ptarmigan winter plumage"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Willow_ptarmigan_winter_plumage.png">Colin Canterbury/USFWS</a>, Public domain, via Wikimedia Commons
+
+========================================================================
+2. Тундряная куропатка (Lagopus muta) [id: lagopus-muta]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Male_rock_ptarmigan_(51101308836).jpg" title="USFWSAlaska, Public domain, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Male_rock_ptarmigan_%2851101308836%29.jpg/960px-Male_rock_ptarmigan_%2851101308836%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Male_rock_ptarmigan_%2851101308836%29.jpg/330px-Male_rock_ptarmigan_%2851101308836%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Male_rock_ptarmigan_%2851101308836%29.jpg/960px-Male_rock_ptarmigan_%2851101308836%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Male_rock_ptarmigan_%2851101308836%29.jpg/1280px-Male_rock_ptarmigan_%2851101308836%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Male_rock_ptarmigan_%2851101308836%29.jpg/3840px-Male_rock_ptarmigan_%2851101308836%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Close-up of a male rock ptarmigan. Photo by Peter Pearsall/USFWS"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Male_rock_ptarmigan_(51101308836).jpg">USFWSAlaska</a>, Public domain, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Female_rock_ptarmigan_(51101391709).jpg" title="USFWSAlaska, Public domain, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Female_rock_ptarmigan_%2851101391709%29.jpg/960px-Female_rock_ptarmigan_%2851101391709%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Female_rock_ptarmigan_%2851101391709%29.jpg/330px-Female_rock_ptarmigan_%2851101391709%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Female_rock_ptarmigan_%2851101391709%29.jpg/960px-Female_rock_ptarmigan_%2851101391709%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Female_rock_ptarmigan_%2851101391709%29.jpg/1280px-Female_rock_ptarmigan_%2851101391709%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Female_rock_ptarmigan_%2851101391709%29.jpg/3840px-Female_rock_ptarmigan_%2851101391709%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Close-up of a female rock ptarmigan. Photo by Peter Pearsall/USFWS"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Female_rock_ptarmigan_(51101391709).jpg">USFWSAlaska</a>, Public domain, via Wikimedia Commons
+
+[Фото 3]
+Подпись: Зимний наряд
+HTML: <a href="https://commons.wikimedia.org/wiki/File:%D0%A2%D1%83%D0%BD%D0%B4%D1%80%D1%8F%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BA%D1%83%D1%80%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0.jpg" title="Savvdm, CC BY-SA 4.0, via Wikimedia Commons"><img width="500" height="598" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/%D0%A2%D1%83%D0%BD%D0%B4%D1%80%D1%8F%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BA%D1%83%D1%80%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0.jpg/500px-%D0%A2%D1%83%D0%BD%D0%B4%D1%80%D1%8F%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BA%D1%83%D1%80%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/%D0%A2%D1%83%D0%BD%D0%B4%D1%80%D1%8F%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BA%D1%83%D1%80%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0.jpg/250px-%D0%A2%D1%83%D0%BD%D0%B4%D1%80%D1%8F%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BA%D1%83%D1%80%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 250w, https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/%D0%A2%D1%83%D0%BD%D0%B4%D1%80%D1%8F%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BA%D1%83%D1%80%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0.jpg/500px-%D0%A2%D1%83%D0%BD%D0%B4%D1%80%D1%8F%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BA%D1%83%D1%80%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 500w" sizes="auto" loading="lazy" alt="Rock Ptarmigan (Lagopus muta)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:%D0%A2%D1%83%D0%BD%D0%B4%D1%80%D1%8F%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BA%D1%83%D1%80%D0%BE%D0%BF%D0%B0%D1%82%D0%BA%D0%B0.jpg">Savvdm</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+3. Каменный глухарь (Tetrao parvirostris) [id: tetrao-parvirostris]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Tetrao_urogalloides_(cropped).jpg" title="Русский:  Игорь Шпиленок, CC BY-SA 3.0, via Wikimedia Commons"><img width="330" height="276" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Tetrao_urogalloides_%28cropped%29.jpg/330px-Tetrao_urogalloides_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Tetrao_urogalloides_%28cropped%29.jpg/330px-Tetrao_urogalloides_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w" sizes="auto" loading="lazy" alt="Tetrao urogalloides (cropped)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Tetrao_urogalloides_(cropped).jpg">Русский:  Игорь Шпиленок</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Tetrao_urogalloides_kamtschaticus_139103990.jpg" title="Валерия Ковалева, CC BY 4.0, via Wikimedia Commons"><img width="600" height="600" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Tetrao_urogalloides_kamtschaticus_139103990.jpg/960px-Tetrao_urogalloides_kamtschaticus_139103990.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Tetrao_urogalloides_kamtschaticus_139103990.jpg/250px-Tetrao_urogalloides_kamtschaticus_139103990.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 250w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Tetrao_urogalloides_kamtschaticus_139103990.jpg/500px-Tetrao_urogalloides_kamtschaticus_139103990.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Tetrao_urogalloides_kamtschaticus_139103990.jpg/960px-Tetrao_urogalloides_kamtschaticus_139103990.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Tetrao_urogalloides_kamtschaticus_139103990.jpg/1280px-Tetrao_urogalloides_kamtschaticus_139103990.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Tetrao urogalloides kamtschaticus 139103990"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Tetrao_urogalloides_kamtschaticus_139103990.jpg">Валерия Ковалева</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+4. Глухарь (Tetrao urogallus) [id: tetrao-urogallus]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Auerhahn_im_Nationalpark_Schwarzwald.jpg" title="Herwig Winter, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Auerhahn_im_Nationalpark_Schwarzwald.jpg/960px-Auerhahn_im_Nationalpark_Schwarzwald.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Auerhahn_im_Nationalpark_Schwarzwald.jpg/330px-Auerhahn_im_Nationalpark_Schwarzwald.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Auerhahn_im_Nationalpark_Schwarzwald.jpg/960px-Auerhahn_im_Nationalpark_Schwarzwald.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Auerhahn_im_Nationalpark_Schwarzwald.jpg/1280px-Auerhahn_im_Nationalpark_Schwarzwald.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Auerhahn_im_Nationalpark_Schwarzwald.jpg/3840px-Auerhahn_im_Nationalpark_Schwarzwald.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Auerhahn im Nationalpark Schwarzwald"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Auerhahn_im_Nationalpark_Schwarzwald.jpg">Herwig Winter</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Grand_t%C3%A9tras_femelle_DSCF5157.jpg" title="Musicaline, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="379" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Grand_t%C3%A9tras_femelle_DSCF5157.jpg/960px-Grand_t%C3%A9tras_femelle_DSCF5157.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Grand_t%C3%A9tras_femelle_DSCF5157.jpg/330px-Grand_t%C3%A9tras_femelle_DSCF5157.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Grand_t%C3%A9tras_femelle_DSCF5157.jpg/960px-Grand_t%C3%A9tras_femelle_DSCF5157.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Grand_t%C3%A9tras_femelle_DSCF5157.jpg/1280px-Grand_t%C3%A9tras_femelle_DSCF5157.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Grand_t%C3%A9tras_femelle_DSCF5157.jpg/3840px-Grand_t%C3%A9tras_femelle_DSCF5157.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Western capercaillie (Tetrao urogallus), female or hen, at the Animal Park of St. Croix, Rhodes, Lorraine, France"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Grand_t%C3%A9tras_femelle_DSCF5157.jpg">Musicaline</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+5. Тетерев-косач (Lyrurus tetrix) [id: lyrurus-tetrix]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Orrtuppen.jpg" title="Spjutkastare, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Orrtuppen.jpg/960px-Orrtuppen.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Orrtuppen.jpg/330px-Orrtuppen.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Orrtuppen.jpg/960px-Orrtuppen.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Orrtuppen.jpg/1280px-Orrtuppen.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Orrtuppen.jpg/3840px-Orrtuppen.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Orrtuppen"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Orrtuppen.jpg">Spjutkastare</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: https://inaturalist-open-data.s3.amazonaws.com/photos/136312133/large.jpeg
+Автор: (с) Mikael Nyman, некоторые права защищены (CC BY), via iNaturalist (https://www.inaturalist.org/photos/136312133?size=large)
+
+
+========================================================================
+6. Кавказский тетерев (Lyrurus mlokosiewiczi) [id: lyrurus-mlokosiewiczi]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Tetrao_mlokosiewiczi_67094840.jpg" title="Andrew Bazdyrev, CC BY 4.0, via Wikimedia Commons"><img width="600" height="450" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tetrao_mlokosiewiczi_67094840.jpg/960px-Tetrao_mlokosiewiczi_67094840.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tetrao_mlokosiewiczi_67094840.jpg/330px-Tetrao_mlokosiewiczi_67094840.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Tetrao_mlokosiewiczi_67094840.jpg/960px-Tetrao_mlokosiewiczi_67094840.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w" sizes="auto" loading="lazy" alt="Caucasian Grouse (Tetrao mlokosiewiczi)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Tetrao_mlokosiewiczi_67094840.jpg">Andrew Bazdyrev</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+7. Рябчик (Tetrastes bonasia) [id: tetrastes-bonasia]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Wiki-ezoraicho_(cropped).jpg" title="Tokumi, Public domain, via Wikimedia Commons"><img width="600" height="465" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Wiki-ezoraicho_%28cropped%29.jpg/960px-Wiki-ezoraicho_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Wiki-ezoraicho_%28cropped%29.jpg/330px-Wiki-ezoraicho_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Wiki-ezoraicho_%28cropped%29.jpg/960px-Wiki-ezoraicho_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w" sizes="auto" loading="lazy" alt="Wiki-ezoraicho (cropped)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Wiki-ezoraicho_(cropped).jpg">Tokumi</a>, Public domain, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Tetrastes_bonasia_2.jpg" title="MichaelHaeckel, CC BY-SA 3.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tetrastes_bonasia_2.jpg/960px-Tetrastes_bonasia_2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tetrastes_bonasia_2.jpg/330px-Tetrastes_bonasia_2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tetrastes_bonasia_2.jpg/960px-Tetrastes_bonasia_2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tetrastes_bonasia_2.jpg/1280px-Tetrastes_bonasia_2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Tetrastes_bonasia_2.jpg/3840px-Tetrastes_bonasia_2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Tetrastes bonasia 2"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Tetrastes_bonasia_2.jpg">MichaelHaeckel</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+
+
+========================================================================
+8. Кавказский улар (Tetraogallus caucasicus) [id: tetraogallus-caucasicus]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Caucasian_Snowcock_iNaturalist.jpg" title="(c) Сергей Грабчак, some rights reserved (CC BY), CC BY 4.0, via Wikimedia Commons"><img width="600" height="450" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Caucasian_Snowcock_iNaturalist.jpg/960px-Caucasian_Snowcock_iNaturalist.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Caucasian_Snowcock_iNaturalist.jpg/330px-Caucasian_Snowcock_iNaturalist.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Caucasian_Snowcock_iNaturalist.jpg/960px-Caucasian_Snowcock_iNaturalist.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Caucasian_Snowcock_iNaturalist.jpg/1280px-Caucasian_Snowcock_iNaturalist.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Caucasian Snowcock iNaturalist"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Caucasian_Snowcock_iNaturalist.jpg">(c) Сергей Грабчак, some rights reserved (CC BY)</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons
