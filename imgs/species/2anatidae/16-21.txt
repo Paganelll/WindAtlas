@@ -1,0 +1,76 @@
+========================================================================
+АТЛАС ВЕТРА — ШАБЛОН ССЫЛОК НА ФОТО (СЕМЕЙСТВО УТИНЫЕ / ANATIDAE)
+========================================================================
+Инструкция по заполнению:
+1. В поле «HTML:» вставляйте код картинки с Wikimedia Commons (кнопка «Use this file on the web» → HTML) или прямую ссылку на фото (например, с iNaturalist).
+2. В поле «Автор:» вставляйте строку с автором и лицензией (HTML-вариант со ссылками).
+3. Поле «Подпись:» можно менять (например: Самец, Самка, Летний наряд, Зимний наряд, Молодая птица) или оставить пустым, если подпись кадру не нужна.
+4. Первое фото в списке вида автоматически станет его обложкой на карточке в каталоге и в «Красной книге».
+5. Лишние блоки «Фото 2» можно удалять или, наоборот, дописывать «Фото 3» по тому же образцу.
+6. Файл можно заполнять частями (например, по 10–15 видов) и присылать по мере готовности.
+
+------------------------------------------------------------------------
+=== ОБЛОЖКА СЕМЕЙСТВА: Утиные (Anatidae) [id: anatidae] ===
+(необязательно — если хотите сразу поставить обложку на страницу отряда)
+HTML: 
+Автор: 
+
+
+========================================================================
+16. Чёрная казарка (Branta bernicla) [id: branta-bernicla]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Brent_goose_(Branta_bernicla)_in_flight.jpg" title="Hobbyfotowiki, CC0, via Wikimedia Commons"><img width="600" height="399" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Brent_goose_%28Branta_bernicla%29_in_flight.jpg/960px-Brent_goose_%28Branta_bernicla%29_in_flight.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Brent_goose_%28Branta_bernicla%29_in_flight.jpg/330px-Brent_goose_%28Branta_bernicla%29_in_flight.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Brent_goose_%28Branta_bernicla%29_in_flight.jpg/960px-Brent_goose_%28Branta_bernicla%29_in_flight.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Brent_goose_%28Branta_bernicla%29_in_flight.jpg/1280px-Brent_goose_%28Branta_bernicla%29_in_flight.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Brent goose (Branta bernicla) in flight"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Brent_goose_(Branta_bernicla)_in_flight.jpg">Hobbyfotowiki</a>, CC0, via Wikimedia Commons
+
+
+========================================================================
+17. Белощёкая казарка (Branta leucopsis) [id: branta-leucopsis]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Barnacle_goose_(52187).jpg" title="Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="389" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Barnacle_goose_%2852187%29.jpg/960px-Barnacle_goose_%2852187%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Barnacle_goose_%2852187%29.jpg/330px-Barnacle_goose_%2852187%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Barnacle_goose_%2852187%29.jpg/960px-Barnacle_goose_%2852187%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Barnacle_goose_%2852187%29.jpg/1280px-Barnacle_goose_%2852187%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Barnacle_goose_%2852187%29.jpg/3840px-Barnacle_goose_%2852187%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Barnacle goose on Djurgarden"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Barnacle_goose_(52187).jpg">Rhododendrites</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: В полете
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Barnacle_goose,_Wei%C3%9Fwangengans_(Branta_leucopsis)_in_flight.jpg" title="Hobbyfotowiki, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Barnacle_goose%2C_Wei%C3%9Fwangengans_%28Branta_leucopsis%29_in_flight.jpg/960px-Barnacle_goose%2C_Wei%C3%9Fwangengans_%28Branta_leucopsis%29_in_flight.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Barnacle_goose%2C_Wei%C3%9Fwangengans_%28Branta_leucopsis%29_in_flight.jpg/330px-Barnacle_goose%2C_Wei%C3%9Fwangengans_%28Branta_leucopsis%29_in_flight.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Barnacle_goose%2C_Wei%C3%9Fwangengans_%28Branta_leucopsis%29_in_flight.jpg/960px-Barnacle_goose%2C_Wei%C3%9Fwangengans_%28Branta_leucopsis%29_in_flight.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Barnacle_goose%2C_Wei%C3%9Fwangengans_%28Branta_leucopsis%29_in_flight.jpg/1280px-Barnacle_goose%2C_Wei%C3%9Fwangengans_%28Branta_leucopsis%29_in_flight.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Branta leucopsis in flight, St. Peter-Ording, Schleswig Holstein,Germany"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Barnacle_goose,_Wei%C3%9Fwangengans_(Branta_leucopsis)_in_flight.jpg">Hobbyfotowiki</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+18. Малая канадская казарка (Branta hutchinsii) [id: branta-hutchinsii]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:016_-_CACKLING_GOOSE_(10-31-06)_sloco,_ca_(8708309130).jpg" title="ALAN SCHMIERER, CC0, via Wikimedia Commons"><img width="600" height="501" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/016_-_CACKLING_GOOSE_%2810-31-06%29_sloco%2C_ca_%288708309130%29.jpg/960px-016_-_CACKLING_GOOSE_%2810-31-06%29_sloco%2C_ca_%288708309130%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/016_-_CACKLING_GOOSE_%2810-31-06%29_sloco%2C_ca_%288708309130%29.jpg/330px-016_-_CACKLING_GOOSE_%2810-31-06%29_sloco%2C_ca_%288708309130%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/016_-_CACKLING_GOOSE_%2810-31-06%29_sloco%2C_ca_%288708309130%29.jpg/960px-016_-_CACKLING_GOOSE_%2810-31-06%29_sloco%2C_ca_%288708309130%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/016_-_CACKLING_GOOSE_%2810-31-06%29_sloco%2C_ca_%288708309130%29.jpg/1280px-016_-_CACKLING_GOOSE_%2810-31-06%29_sloco%2C_ca_%288708309130%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="016 - CACKLING GOOSE (10-31-06) sloco, ca (8708309130)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:016_-_CACKLING_GOOSE_(10-31-06)_sloco,_ca_(8708309130).jpg">ALAN SCHMIERER</a>, CC0, via Wikimedia Commons
+
+
+========================================================================
+19. Канадская казарка (Branta canadensis) [id: branta-canadensis]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Branta_canadensis,_Frederiksberg_Have,_Denmark,_20220617_1627_6918.jpg" title="Jakub Hałun, CC BY-SA 4.0, via Wikimedia Commons"><img width="506" height="600" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Branta_canadensis%2C_Frederiksberg_Have%2C_Denmark%2C_20220617_1627_6918.jpg/960px-Branta_canadensis%2C_Frederiksberg_Have%2C_Denmark%2C_20220617_1627_6918.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Branta_canadensis%2C_Frederiksberg_Have%2C_Denmark%2C_20220617_1627_6918.jpg/250px-Branta_canadensis%2C_Frederiksberg_Have%2C_Denmark%2C_20220617_1627_6918.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 250w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Branta_canadensis%2C_Frederiksberg_Have%2C_Denmark%2C_20220617_1627_6918.jpg/500px-Branta_canadensis%2C_Frederiksberg_Have%2C_Denmark%2C_20220617_1627_6918.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Branta_canadensis%2C_Frederiksberg_Have%2C_Denmark%2C_20220617_1627_6918.jpg/960px-Branta_canadensis%2C_Frederiksberg_Have%2C_Denmark%2C_20220617_1627_6918.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Branta_canadensis%2C_Frederiksberg_Have%2C_Denmark%2C_20220617_1627_6918.jpg/1920px-Branta_canadensis%2C_Frederiksberg_Have%2C_Denmark%2C_20220617_1627_6918.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1920w" sizes="auto" loading="lazy" alt="Canada goose, Frederiksberg Gardens, Frederiksberg, Denmark"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Branta_canadensis,_Frederiksberg_Have,_Denmark,_20220617_1627_6918.jpg">Jakub Hałun</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+20. Краснозобая казарка (Branta ruficollis) [id: branta-ruficollis]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Branta_ruficollis_001.jpg" title="Lilly M, CC BY-SA 3.0, via Wikimedia Commons"><img width="600" height="402" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Branta_ruficollis_001.jpg/960px-Branta_ruficollis_001.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Branta_ruficollis_001.jpg/330px-Branta_ruficollis_001.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Branta_ruficollis_001.jpg/960px-Branta_ruficollis_001.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Branta_ruficollis_001.jpg/1280px-Branta_ruficollis_001.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Branta ruficollis 001"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Branta_ruficollis_001.jpg">Lilly M</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+
+
+========================================================================
+21. Огарь (красная утка) (Tadorna ferruginea) [id: tadorna-ferruginea]
+========================================================================
+[Фото 1]
+Подпись: Самка (слева) и самец (справа)
+HTML: <a href="https://commons.wikimedia.org/wiki/File:A_couple_of_Tadorna_ferruginea.jpg" title="Michael Gäbler, CC BY 3.0, via Wikimedia Commons"><img width="422" height="600" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/A_couple_of_Tadorna_ferruginea.jpg/500px-A_couple_of_Tadorna_ferruginea.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/A_couple_of_Tadorna_ferruginea.jpg/250px-A_couple_of_Tadorna_ferruginea.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 250w, https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/A_couple_of_Tadorna_ferruginea.jpg/500px-A_couple_of_Tadorna_ferruginea.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 500w, https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/A_couple_of_Tadorna_ferruginea.jpg/960px-A_couple_of_Tadorna_ferruginea.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w" sizes="auto" loading="lazy" alt="A couple of Tadorna ferruginea"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:A_couple_of_Tadorna_ferruginea.jpg">Michael Gäbler</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons
+

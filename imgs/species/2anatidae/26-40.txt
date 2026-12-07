@@ -1,0 +1,557 @@
+========================================================================
+АТЛАС ВЕТРА — ШАБЛОН ССЫЛОК НА ФОТО (СЕМЕЙСТВО УТИНЫЕ / ANATIDAE)
+========================================================================
+Инструкция по заполнению:
+1. В поле «HTML:» вставляйте код картинки с Wikimedia Commons (кнопка «Use this file on the web» → HTML) или прямую ссылку на фото (например, с iNaturalist).
+2. В поле «Автор:» вставляйте строку с автором и лицензией (HTML-вариант со ссылками).
+3. Поле «Подпись:» можно менять (например: Самец, Самка, Летний наряд, Зимний наряд, Молодая птица) или оставить пустым, если подпись кадру не нужна.
+4. Первое фото в списке вида автоматически станет его обложкой на карточке в каталоге и в «Красной книге».
+5. Лишние блоки «Фото 2» можно удалять или, наоборот, дописывать «Фото 3» по тому же образцу.
+6. Файл можно заполнять частями (например, по 10–15 видов) и присылать по мере готовности.
+
+------------------------------------------------------------------------
+=== ОБЛОЖКА СЕМЕЙСТВА: Утиные (Anatidae) [id: anatidae] ===
+(необязательно — если хотите сразу поставить обложку на страницу отряда)
+HTML: 
+Автор: 
+
+
+
+========================================================================
+26. Касатка (косатый селезень) (Anas falcata) [id: anas-falcata]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Falcated_Duck_3.jpg" title="Amaury Laporte, CC BY 2.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Falcated_Duck_3.jpg/960px-Falcated_Duck_3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Falcated_Duck_3.jpg/330px-Falcated_Duck_3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Falcated_Duck_3.jpg/960px-Falcated_Duck_3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Falcated_Duck_3.jpg/1280px-Falcated_Duck_3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Falcated_Duck_3.jpg/3840px-Falcated_Duck_3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Falcated Duck 3"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Falcated_Duck_3.jpg">Amaury Laporte</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Falcated_Duck_(Anas_falcata)_RWD3.jpg" title="Dick Daniels (http://theworldbirds.org/), CC BY-SA 3.0, via Wikimedia Commons"><img width="600" height="450" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Falcated_Duck_%28Anas_falcata%29_RWD3.jpg/960px-Falcated_Duck_%28Anas_falcata%29_RWD3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Falcated_Duck_%28Anas_falcata%29_RWD3.jpg/330px-Falcated_Duck_%28Anas_falcata%29_RWD3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Falcated_Duck_%28Anas_falcata%29_RWD3.jpg/960px-Falcated_Duck_%28Anas_falcata%29_RWD3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Falcated_Duck_%28Anas_falcata%29_RWD3.jpg/1280px-Falcated_Duck_%28Anas_falcata%29_RWD3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Falcated Duck (Anas falcata) RWD3"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Falcated_Duck_(Anas_falcata)_RWD3.jpg">Dick Daniels (http://theworldbirds.org/)</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+
+
+========================================================================
+27. Серая утка (Anas strepera) [id: anas-strepera]
+========================================================================
+[Фото 1]
+Подпись: Самец (слева) и самка (справа)
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Anas_strepera_M_F.JPG" title="Mykola Swarnyk, CC BY-SA 3.0, via Wikimedia Commons"><img width="600" height="356" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Anas_strepera_M_F.JPG/960px-Anas_strepera_M_F.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Anas_strepera_M_F.JPG/330px-Anas_strepera_M_F.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Anas_strepera_M_F.JPG/960px-Anas_strepera_M_F.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Anas_strepera_M_F.JPG/1280px-Anas_strepera_M_F.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Anas strepera M F"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Anas_strepera_M_F.JPG">Mykola Swarnyk</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+
+
+========================================================================
+28. Чирок-клоктун (Anas formosa) [id: anas-formosa]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Sibirionetta_formosa_03.jpg" title="Sun Jiao (Interaccoonale), CC BY 4.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Sibirionetta_formosa_03.jpg/960px-Sibirionetta_formosa_03.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Sibirionetta_formosa_03.jpg/330px-Sibirionetta_formosa_03.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Sibirionetta_formosa_03.jpg/960px-Sibirionetta_formosa_03.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Sibirionetta_formosa_03.jpg/1280px-Sibirionetta_formosa_03.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Sibirionetta_formosa_03.jpg/3840px-Sibirionetta_formosa_03.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Sibirionetta formosa 03"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Sibirionetta_formosa_03.jpg">Sun Jiao (Interaccoonale)</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Wiki-tomoe-mesu.jpg" title="Tokumi, Copyrighted free use, via Wikimedia Commons"><img width="600" height="450" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Wiki-tomoe-mesu.jpg/960px-Wiki-tomoe-mesu.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Wiki-tomoe-mesu.jpg/330px-Wiki-tomoe-mesu.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Wiki-tomoe-mesu.jpg/960px-Wiki-tomoe-mesu.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w" sizes="auto" loading="lazy" alt="Wiki-tomoe-mesu"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Wiki-tomoe-mesu.jpg">Tokumi</a>, Copyrighted free use, via Wikimedia Commons
+
+
+========================================================================
+29. Чирок-свистунок (Anas crecca) [id: anas-crecca]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Common_Teal_Male_(8602525826).jpg" title="Koshy Koshy from Faridabad, Haryana, India, CC BY 2.0, via Wikimedia Commons"><img width="600" height="381" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Common_Teal_Male_%288602525826%29.jpg/960px-Common_Teal_Male_%288602525826%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Common_Teal_Male_%288602525826%29.jpg/330px-Common_Teal_Male_%288602525826%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Common_Teal_Male_%288602525826%29.jpg/960px-Common_Teal_Male_%288602525826%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w" sizes="auto" loading="lazy" alt="Common Teal Male (8602525826)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Common_Teal_Male_(8602525826).jpg">Koshy Koshy from Faridabad, Haryana, India</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Krickente.jpg" title="FokusNatur, CC BY-SA 3.0, via Wikimedia Commons"><img width="600" height="399" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Krickente.jpg/960px-Krickente.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Krickente.jpg/330px-Krickente.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Krickente.jpg/960px-Krickente.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w" sizes="auto" loading="lazy" alt="Krickente"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Krickente.jpg">FokusNatur</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+
+
+========================================================================
+30. Зеленокрылый чирок (Anas carolinensis) [id: anas-carolinensis]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Green-winged_Teal,_Port_Aransas,_Texas.jpg" title="Alan D. Wilson, CC BY-SA 2.5, via Wikimedia Commons"><img width="330" height="220" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Green-winged_Teal%2C_Port_Aransas%2C_Texas.jpg/330px-Green-winged_Teal%2C_Port_Aransas%2C_Texas.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Green-winged_Teal%2C_Port_Aransas%2C_Texas.jpg/330px-Green-winged_Teal%2C_Port_Aransas%2C_Texas.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w" sizes="auto" loading="lazy" alt="Green-winged Teal, Port Aransas, Texas"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Green-winged_Teal,_Port_Aransas,_Texas.jpg">Alan D. Wilson</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Green-winged_teal_in_Central_Park_(54312).jpg" title="Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="463" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Green-winged_teal_in_Central_Park_%2854312%29.jpg/960px-Green-winged_teal_in_Central_Park_%2854312%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Green-winged_teal_in_Central_Park_%2854312%29.jpg/330px-Green-winged_teal_in_Central_Park_%2854312%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Green-winged_teal_in_Central_Park_%2854312%29.jpg/960px-Green-winged_teal_in_Central_Park_%2854312%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Green-winged_teal_in_Central_Park_%2854312%29.jpg/1280px-Green-winged_teal_in_Central_Park_%2854312%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Female green-winged teal in the Central Park Reservoir"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Green-winged_teal_in_Central_Park_(54312).jpg">Rhododendrites</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+31. Кряква (Anas platyrhynchos) [id: anas-platyrhynchos]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_in_Montreal,_Canada.jpg" title="Wilfredo Rodríguez (Wilfredor), CC0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Anas_platyrhynchos_in_Montreal%2C_Canada.jpg/960px-Anas_platyrhynchos_in_Montreal%2C_Canada.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Anas_platyrhynchos_in_Montreal%2C_Canada.jpg/330px-Anas_platyrhynchos_in_Montreal%2C_Canada.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Anas_platyrhynchos_in_Montreal%2C_Canada.jpg/960px-Anas_platyrhynchos_in_Montreal%2C_Canada.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Anas_platyrhynchos_in_Montreal%2C_Canada.jpg/1280px-Anas_platyrhynchos_in_Montreal%2C_Canada.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Anas_platyrhynchos_in_Montreal%2C_Canada.jpg/3840px-Anas_platyrhynchos_in_Montreal%2C_Canada.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Anas platyrhynchos in Montreal, Canada"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_in_Montreal,_Canada.jpg">Wilfredo Rodríguez (Wilfredor)</a>, CC0, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_(Female)_in_Locarno.jpg" title="Commonists, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="414" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Anas_platyrhynchos_%28Female%29_in_Locarno.jpg/960px-Anas_platyrhynchos_%28Female%29_in_Locarno.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Anas_platyrhynchos_%28Female%29_in_Locarno.jpg/330px-Anas_platyrhynchos_%28Female%29_in_Locarno.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Anas_platyrhynchos_%28Female%29_in_Locarno.jpg/960px-Anas_platyrhynchos_%28Female%29_in_Locarno.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Anas_platyrhynchos_%28Female%29_in_Locarno.jpg/1280px-Anas_platyrhynchos_%28Female%29_in_Locarno.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Anas_platyrhynchos_%28Female%29_in_Locarno.jpg/3840px-Anas_platyrhynchos_%28Female%29_in_Locarno.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Anas platyrhynchos (Female)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_(Female)_in_Locarno.jpg">Commonists</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+32. Пестроносая кряква (Anas poecilorhyncha) [id: anas-poecilorhyncha]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg" title="Timothy A. Gonsalves, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="450" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg/960px-Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg/330px-Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg/960px-Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg/1280px-Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg/3840px-Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Pair Indian Spot-billed Duck Karanji Mysore Dec23 A7C 08342"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg">Timothy A. Gonsalves</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+33. Чёрная кряква (Anas zonorhyncha) [id: anas-zonorhyncha]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Spot-billed_duck_at_Expo%E2%80%9970_Commemorative_Park_in_Osaka,_November_2015_II.jpg" title="Photo by Laitche, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="394" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Spot-billed_duck_at_Expo%E2%80%9970_Commemorative_Park_in_Osaka%2C_November_2015_II.jpg/960px-Spot-billed_duck_at_Expo%E2%80%9970_Commemorative_Park_in_Osaka%2C_November_2015_II.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Spot-billed_duck_at_Expo%E2%80%9970_Commemorative_Park_in_Osaka%2C_November_2015_II.jpg/330px-Spot-billed_duck_at_Expo%E2%80%9970_Commemorative_Park_in_Osaka%2C_November_2015_II.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Spot-billed_duck_at_Expo%E2%80%9970_Commemorative_Park_in_Osaka%2C_November_2015_II.jpg/960px-Spot-billed_duck_at_Expo%E2%80%9970_Commemorative_Park_in_Osaka%2C_November_2015_II.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Spot-billed_duck_at_Expo%E2%80%9970_Commemorative_Park_in_Osaka%2C_November_2015_II.jpg/1280px-Spot-billed_duck_at_Expo%E2%80%9970_Commemorative_Park_in_Osaka%2C_November_2015_II.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Spot-billed_duck_at_Expo%E2%80%9970_Commemorative_Park_in_Osaka%2C_November_2015_II.jpg/3840px-Spot-billed_duck_at_Expo%E2%80%9970_Commemorative_Park_in_Osaka%2C_November_2015_II.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Spot-billed duck at Expo’70 Commemorative Park in Osaka, November 2015 II"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Spot-billed_duck_at_Expo%E2%80%9970_Commemorative_Park_in_Osaka,_November_2015_II.jpg">Photo by Laitche</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+34. Шилохвость (Anas acuta) [id: anas-acuta]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Northern_pintail_drake_in_flight_at_Llano_Seco-2961.jpg" title="Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Northern_pintail_drake_in_flight_at_Llano_Seco-2961.jpg/960px-Northern_pintail_drake_in_flight_at_Llano_Seco-2961.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Northern_pintail_drake_in_flight_at_Llano_Seco-2961.jpg/330px-Northern_pintail_drake_in_flight_at_Llano_Seco-2961.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Northern_pintail_drake_in_flight_at_Llano_Seco-2961.jpg/960px-Northern_pintail_drake_in_flight_at_Llano_Seco-2961.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Northern_pintail_drake_in_flight_at_Llano_Seco-2961.jpg/1280px-Northern_pintail_drake_in_flight_at_Llano_Seco-2961.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Northern pintail (Anas acuta)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Northern_pintail_drake_in_flight_at_Llano_Seco-2961.jpg">Frank Schulenburg</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Female_northern_pintail_in_flight-1827.jpg" title="Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Female_northern_pintail_in_flight-1827.jpg/960px-Female_northern_pintail_in_flight-1827.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Female_northern_pintail_in_flight-1827.jpg/330px-Female_northern_pintail_in_flight-1827.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Female_northern_pintail_in_flight-1827.jpg/960px-Female_northern_pintail_in_flight-1827.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Female_northern_pintail_in_flight-1827.jpg/1280px-Female_northern_pintail_in_flight-1827.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Female_northern_pintail_in_flight-1827.jpg/3840px-Female_northern_pintail_in_flight-1827.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Female northern pintail (Anas acuta) in flight at the Sacramento National Wildlife Refuge Complex, California USA"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Female_northern_pintail_in_flight-1827.jpg">Frank Schulenburg</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+35. Чирок-трескунок (Anas querquedula) [id: anas-querquedula]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Garganey_(_Anas_querquedula_)_Drake_..._South_Yorkshire_(53695451967).jpg" title="peterichman, CC BY-SA 2.0, via Wikimedia Commons"><img width="600" height="343" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Garganey_%28_Anas_querquedula_%29_Drake_..._South_Yorkshire_%2853695451967%29.jpg/960px-Garganey_%28_Anas_querquedula_%29_Drake_..._South_Yorkshire_%2853695451967%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Garganey_%28_Anas_querquedula_%29_Drake_..._South_Yorkshire_%2853695451967%29.jpg/330px-Garganey_%28_Anas_querquedula_%29_Drake_..._South_Yorkshire_%2853695451967%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Garganey_%28_Anas_querquedula_%29_Drake_..._South_Yorkshire_%2853695451967%29.jpg/960px-Garganey_%28_Anas_querquedula_%29_Drake_..._South_Yorkshire_%2853695451967%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Garganey_%28_Anas_querquedula_%29_Drake_..._South_Yorkshire_%2853695451967%29.jpg/1280px-Garganey_%28_Anas_querquedula_%29_Drake_..._South_Yorkshire_%2853695451967%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Garganey_%28_Anas_querquedula_%29_Drake_..._South_Yorkshire_%2853695451967%29.jpg/3840px-Garganey_%28_Anas_querquedula_%29_Drake_..._South_Yorkshire_%2853695451967%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Garganey ( Anas querquedula ) Drake ... South Yorkshire (53695451967)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Garganey_(_Anas_querquedula_)_Drake_..._South_Yorkshire_(53695451967).jpg">peterichman</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Anas_querquedula,_Hong_Kong_1.jpg" title="Frankie Chu from Hong Kong香港, CC BY-SA 2.0, via Wikimedia Commons"><img width="600" height="450" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Anas_querquedula%2C_Hong_Kong_1.jpg/960px-Anas_querquedula%2C_Hong_Kong_1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Anas_querquedula%2C_Hong_Kong_1.jpg/330px-Anas_querquedula%2C_Hong_Kong_1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Anas_querquedula%2C_Hong_Kong_1.jpg/960px-Anas_querquedula%2C_Hong_Kong_1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w" sizes="auto" loading="lazy" alt="Anas querquedula, Hong Kong 1"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Anas_querquedula,_Hong_Kong_1.jpg">Frankie Chu from Hong Kong香港</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons
+
+
+========================================================================
+36. Широконоска (Anas clypeata) [id: anas-clypeata]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Male_northern_shoveler_in_flight-0208.jpg" title="Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Male_northern_shoveler_in_flight-0208.jpg/960px-Male_northern_shoveler_in_flight-0208.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Male_northern_shoveler_in_flight-0208.jpg/330px-Male_northern_shoveler_in_flight-0208.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Male_northern_shoveler_in_flight-0208.jpg/960px-Male_northern_shoveler_in_flight-0208.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Male_northern_shoveler_in_flight-0208.jpg/1280px-Male_northern_shoveler_in_flight-0208.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Male northern shoveler in flight-0208"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Male_northern_shoveler_in_flight-0208.jpg">Frank Schulenburg</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Female_northern_sheveler_(Spatula_clypeata)_in_Algeria.jpg" title="aissadjamelfilali, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="431" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Female_northern_sheveler_%28Spatula_clypeata%29_in_Algeria.jpg/960px-Female_northern_sheveler_%28Spatula_clypeata%29_in_Algeria.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Female_northern_sheveler_%28Spatula_clypeata%29_in_Algeria.jpg/330px-Female_northern_sheveler_%28Spatula_clypeata%29_in_Algeria.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Female_northern_sheveler_%28Spatula_clypeata%29_in_Algeria.jpg/960px-Female_northern_sheveler_%28Spatula_clypeata%29_in_Algeria.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Female_northern_sheveler_%28Spatula_clypeata%29_in_Algeria.jpg/1280px-Female_northern_sheveler_%28Spatula_clypeata%29_in_Algeria.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Female northern sheveler (Spatula clypeata) in Algeria"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Female_northern_sheveler_(Spatula_clypeata)_in_Algeria.jpg">aissadjamelfilali</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+37. Мраморный чирок (Marmaronetta angustirostris) [id: marmaronetta-angustirostris]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Marmaronetta_angustirostris_qtl1.jpg" title="Quartl, CC BY-SA 3.0, via Wikimedia Commons"><img width="600" height="414" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Marmaronetta_angustirostris_qtl1.jpg/960px-Marmaronetta_angustirostris_qtl1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Marmaronetta_angustirostris_qtl1.jpg/330px-Marmaronetta_angustirostris_qtl1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Marmaronetta_angustirostris_qtl1.jpg/960px-Marmaronetta_angustirostris_qtl1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Marmaronetta_angustirostris_qtl1.jpg/1280px-Marmaronetta_angustirostris_qtl1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Marmaronetta_angustirostris_qtl1.jpg/3840px-Marmaronetta_angustirostris_qtl1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Marmaronetta angustirostris qtl1"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Marmaronetta_angustirostris_qtl1.jpg">Quartl</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+
+
+========================================================================
+38. Красноносый нырок (Netta rufina) [id: netta-rufina]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Netta_rufina_(Red-crested_Pochard)_Male,_London_Wetland_Centre_-_Diliff.jpg" title="Diliff, CC BY-SA 3.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Netta_rufina_%28Red-crested_Pochard%29_Male%2C_London_Wetland_Centre_-_Diliff.jpg/960px-Netta_rufina_%28Red-crested_Pochard%29_Male%2C_London_Wetland_Centre_-_Diliff.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Netta_rufina_%28Red-crested_Pochard%29_Male%2C_London_Wetland_Centre_-_Diliff.jpg/330px-Netta_rufina_%28Red-crested_Pochard%29_Male%2C_London_Wetland_Centre_-_Diliff.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Netta_rufina_%28Red-crested_Pochard%29_Male%2C_London_Wetland_Centre_-_Diliff.jpg/960px-Netta_rufina_%28Red-crested_Pochard%29_Male%2C_London_Wetland_Centre_-_Diliff.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Netta_rufina_%28Red-crested_Pochard%29_Male%2C_London_Wetland_Centre_-_Diliff.jpg/1280px-Netta_rufina_%28Red-crested_Pochard%29_Male%2C_London_Wetland_Centre_-_Diliff.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Netta_rufina_%28Red-crested_Pochard%29_Male%2C_London_Wetland_Centre_-_Diliff.jpg/3840px-Netta_rufina_%28Red-crested_Pochard%29_Male%2C_London_Wetland_Centre_-_Diliff.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Male Red Crested Pochard"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Netta_rufina_(Red-crested_Pochard)_Male,_London_Wetland_Centre_-_Diliff.jpg">Diliff</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Red-crested_Pochard_by_Tisha_Mukherjee_06.jpg" title="Tisha Mukherjee, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="450" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Red-crested_Pochard_by_Tisha_Mukherjee_06.jpg/960px-Red-crested_Pochard_by_Tisha_Mukherjee_06.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Red-crested_Pochard_by_Tisha_Mukherjee_06.jpg/330px-Red-crested_Pochard_by_Tisha_Mukherjee_06.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Red-crested_Pochard_by_Tisha_Mukherjee_06.jpg/960px-Red-crested_Pochard_by_Tisha_Mukherjee_06.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Red-crested_Pochard_by_Tisha_Mukherjee_06.jpg/1280px-Red-crested_Pochard_by_Tisha_Mukherjee_06.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Red-crested_Pochard_by_Tisha_Mukherjee_06.jpg/3840px-Red-crested_Pochard_by_Tisha_Mukherjee_06.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Red-crested Pochard"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Red-crested_Pochard_by_Tisha_Mukherjee_06.jpg">Tisha Mukherjee</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+39. Красноголовый нырок (Aythya ferina) [id: aythya-ferina]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Common_Pochard_2025_11_11_09.jpg" title="Alexis Lours, CC BY 4.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Common_Pochard_2025_11_11_09.jpg/960px-Common_Pochard_2025_11_11_09.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Common_Pochard_2025_11_11_09.jpg/330px-Common_Pochard_2025_11_11_09.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Common_Pochard_2025_11_11_09.jpg/960px-Common_Pochard_2025_11_11_09.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Common_Pochard_2025_11_11_09.jpg/1280px-Common_Pochard_2025_11_11_09.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Common_Pochard_2025_11_11_09.jpg/3840px-Common_Pochard_2025_11_11_09.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="A male common pochard (Aythya ferina) swimming."></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Common_Pochard_2025_11_11_09.jpg">Alexis Lours</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Common_Pochard_2026_04_06_15.jpg" title="Alexis Lours, CC BY 4.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Common_Pochard_2026_04_06_15.jpg/960px-Common_Pochard_2026_04_06_15.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Common_Pochard_2026_04_06_15.jpg/330px-Common_Pochard_2026_04_06_15.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Common_Pochard_2026_04_06_15.jpg/960px-Common_Pochard_2026_04_06_15.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Common_Pochard_2026_04_06_15.jpg/1280px-Common_Pochard_2026_04_06_15.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Common_Pochard_2026_04_06_15.jpg/3840px-Common_Pochard_2026_04_06_15.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="A female common pochard (Aythya ferina) swimming."></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Common_Pochard_2026_04_06_15.jpg">Alexis Lours</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+40. Парусиновый нырок (Aythya valisineria) [id: aythya-valisineria]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Canvasback_oakley_street_2.2.25_DSC_4163-topaz-rawdenoise.jpg" title="lwolfartist, CC BY 2.0, via Wikimedia Commons"><img width="600" height="399" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Canvasback_oakley_street_2.2.25_DSC_4163-topaz-rawdenoise.jpg/960px-Canvasback_oakley_street_2.2.25_DSC_4163-topaz-rawdenoise.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Canvasback_oakley_street_2.2.25_DSC_4163-topaz-rawdenoise.jpg/330px-Canvasback_oakley_street_2.2.25_DSC_4163-topaz-rawdenoise.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Canvasback_oakley_street_2.2.25_DSC_4163-topaz-rawdenoise.jpg/960px-Canvasback_oakley_street_2.2.25_DSC_4163-topaz-rawdenoise.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Canvasback_oakley_street_2.2.25_DSC_4163-topaz-rawdenoise.jpg/1280px-Canvasback_oakley_street_2.2.25_DSC_4163-topaz-rawdenoise.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Canvasback_oakley_street_2.2.25_DSC_4163-topaz-rawdenoise.jpg/3840px-Canvasback_oakley_street_2.2.25_DSC_4163-topaz-rawdenoise.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="&#039;&#039;Aythya valisineria&#039;&#039;"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Canvasback_oakley_street_2.2.25_DSC_4163-topaz-rawdenoise.jpg">lwolfartist</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Самка
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Canvasback_oakley_street_2.2.25_DSC_4311-topaz-rawdenoise.jpg" title="lwolfartist, CC BY 2.0, via Wikimedia Commons"><img width="600" height="480" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Canvasback_oakley_street_2.2.25_DSC_4311-topaz-rawdenoise.jpg/960px-Canvasback_oakley_street_2.2.25_DSC_4311-topaz-rawdenoise.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Canvasback_oakley_street_2.2.25_DSC_4311-topaz-rawdenoise.jpg/330px-Canvasback_oakley_street_2.2.25_DSC_4311-topaz-rawdenoise.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Canvasback_oakley_street_2.2.25_DSC_4311-topaz-rawdenoise.jpg/960px-Canvasback_oakley_street_2.2.25_DSC_4311-topaz-rawdenoise.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Canvasback_oakley_street_2.2.25_DSC_4311-topaz-rawdenoise.jpg/1280px-Canvasback_oakley_street_2.2.25_DSC_4311-topaz-rawdenoise.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Canvasback_oakley_street_2.2.25_DSC_4311-topaz-rawdenoise.jpg/3840px-Canvasback_oakley_street_2.2.25_DSC_4311-topaz-rawdenoise.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="&#039;&#039;Aythya valisineria&#039;&#039;"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Canvasback_oakley_street_2.2.25_DSC_4311-topaz-rawdenoise.jpg">lwolfartist</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons
+
+
+========================================================================
+41. Американский красноголовый нырок (Aythya americana) [id: aythya-americana]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+42. Белоглазый нырок (белоглазая чернеть) (Aythya nyroca) [id: aythya-nyroca]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+43. Бэров нырок (нырок Бэра) (Aythya baeri) [id: aythya-baeri]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+44. Хохлатая чернеть (Aythya fuligula) [id: aythya-fuligula]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+45. Морская чернеть (Aythya marila) [id: aythya-marila]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+46. Малая морская чернеть (Aythya affinis) [id: aythya-affinis]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+47. Обыкновенная гага (Somateria mollissima) [id: somateria-mollissima]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+48. Гага-гребенушка (Somateria spectabilis) [id: somateria-spectabilis]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+49. Очковая гага (Somateria fischeri) [id: somateria-fischeri]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+50. Сибирская (Стеллерова) гага (Polysticta stelleri) [id: polysticta-stelleri]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+51. Каменушка (Histrionicus histrionicus) [id: histrionicus-histrionicus]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+52. Морянка (Clangula hyemalis) [id: clangula-hyemalis]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+53. Американская синьга (Melanitta americana) [id: melanitta-americana]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+54. Синьга (Melanitta nigra) [id: melanitta-nigra]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+55. Пестроносый турпан (Melanitta perspicillata) [id: melanitta-perspicillata]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+56. Турпан (Melanitta fusca) [id: melanitta-fusca]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+57. Горбоносый турпан (Melanitta deglandi) [id: melanitta-deglandi]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+58. Гоголь (Bucephala clangula) [id: bucephala-clangula]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+59. Исландский гоголь (Bucephala islandica) [id: bucephala-islandica]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+60. Гоголь-головастик (малый гоголь) (Bucephala albeola) [id: bucephala-albeola]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+61. Луток (Mergus albellus (Mergellus albellus)) [id: mergus-albellus]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+62. Длинноносый (средний) крохаль (Mergus serrator) [id: mergus-serrator]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+63. Большой крохаль (Mergus merganser) [id: mergus-merganser]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+64. Чешуйчатый крохаль (Mergus squamatus) [id: mergus-squamatus]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+65. Савка (Oxyura leucocephala) [id: oxyura-leucocephala]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 

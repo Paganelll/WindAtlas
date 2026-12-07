@@ -1,0 +1,832 @@
+========================================================================
+АТЛАС ВЕТРА — ШАБЛОН ССЫЛОК НА ФОТО (СЕМЕЙСТВО УТИНЫЕ / ANATIDAE)
+========================================================================
+Инструкция по заполнению:
+1. В поле «HTML:» вставляйте код картинки с Wikimedia Commons (кнопка «Use this file on the web» → HTML) или прямую ссылку на фото (например, с iNaturalist).
+2. В поле «Автор:» вставляйте строку с автором и лицензией (HTML-вариант со ссылками).
+3. Поле «Подпись:» можно менять (например: Самец, Самка, Летний наряд, Зимний наряд, Молодая птица) или оставить пустым, если подпись кадру не нужна.
+4. Первое фото в списке вида автоматически станет его обложкой на карточке в каталоге и в «Красной книге».
+5. Лишние блоки «Фото 2» можно удалять или, наоборот, дописывать «Фото 3» по тому же образцу.
+6. Файл можно заполнять частями (например, по 10–15 видов) и присылать по мере готовности.
+
+------------------------------------------------------------------------
+=== ОБЛОЖКА СЕМЕЙСТВА: Утиные (Anatidae) [id: anatidae] ===
+(необязательно — если хотите сразу поставить обложку на страницу отряда)
+HTML: 
+Автор: 
+
+
+========================================================================
+1. Лебедь-шипун (Cygnus olor) [id: cygnus-olor]
+========================================================================
+[Фото 1]
+Подпись: Взрослая птица
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Mute_swan_Vrhnika.jpg" title="Yerpo, CC BY-SA 3.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mute_swan_Vrhnika.jpg/960px-Mute_swan_Vrhnika.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mute_swan_Vrhnika.jpg/330px-Mute_swan_Vrhnika.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mute_swan_Vrhnika.jpg/960px-Mute_swan_Vrhnika.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mute_swan_Vrhnika.jpg/1280px-Mute_swan_Vrhnika.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mute_swan_Vrhnika.jpg/3840px-Mute_swan_Vrhnika.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Mute swan Vrhnika"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Mute_swan_Vrhnika.jpg">Yerpo</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Молодая птица
+HTML: <a href="https://commons.wikimedia.org/wiki/File:CygnusOlorJuvenile.jpg" title="Thermos, CC BY-SA 3.0, via Wikimedia Commons"><img width="600" height="366" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/CygnusOlorJuvenile.jpg/960px-CygnusOlorJuvenile.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/CygnusOlorJuvenile.jpg/330px-CygnusOlorJuvenile.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/CygnusOlorJuvenile.jpg/960px-CygnusOlorJuvenile.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/CygnusOlorJuvenile.jpg/1280px-CygnusOlorJuvenile.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Mute swan (Cygnus olor), juvenile, near Vanhankaupunginlahti, Finland"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:CygnusOlorJuvenile.jpg">Thermos</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+
+
+========================================================================
+2. Малый (тундровый) лебедь (Cygnus bewickii) [id: cygnus-bewickii]
+========================================================================
+[Фото 1]
+Подпись: Взрослая птица
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Cygnus_bewickii_01.jpg" title="Maga-chan, CC BY-SA 2.5, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Cygnus_bewickii_01.jpg/960px-Cygnus_bewickii_01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Cygnus_bewickii_01.jpg/330px-Cygnus_bewickii_01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Cygnus_bewickii_01.jpg/960px-Cygnus_bewickii_01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Cygnus_bewickii_01.jpg/1280px-Cygnus_bewickii_01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Cygnus bewickii 01"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Cygnus_bewickii_01.jpg">Maga-chan</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Молодая птица
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Cygnus_columbianus_bewickii_(young).JPG" title="Alpsdake, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Cygnus_columbianus_bewickii_%28young%29.JPG/960px-Cygnus_columbianus_bewickii_%28young%29.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Cygnus_columbianus_bewickii_%28young%29.JPG/330px-Cygnus_columbianus_bewickii_%28young%29.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Cygnus_columbianus_bewickii_%28young%29.JPG/960px-Cygnus_columbianus_bewickii_%28young%29.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Cygnus_columbianus_bewickii_%28young%29.JPG/1280px-Cygnus_columbianus_bewickii_%28young%29.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Cygnus columbianus bewickii (young)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Cygnus_columbianus_bewickii_(young).JPG">Alpsdake</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+3. Лебедь-трубач (Cygnus buccinator) [id: cygnus-buccinator]
+========================================================================
+[Фото 1]
+Подпись: Взрослая птица
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Trumpeter_swan_(91399).jpg" title="Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="391" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Trumpeter_swan_%2891399%29.jpg/960px-Trumpeter_swan_%2891399%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Trumpeter_swan_%2891399%29.jpg/330px-Trumpeter_swan_%2891399%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Trumpeter_swan_%2891399%29.jpg/960px-Trumpeter_swan_%2891399%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Trumpeter_swan_%2891399%29.jpg/1280px-Trumpeter_swan_%2891399%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Trumpeter swan at Sunnyside Beach, Toronto"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Trumpeter_swan_(91399).jpg">Rhododendrites</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: Молодая птица
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Cygnus_buccinator_juv_Scarborough_Bluffs_Toronto.jpg" title="Mykola Swarnyk, CC BY-SA 3.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cygnus_buccinator_juv_Scarborough_Bluffs_Toronto.jpg/960px-Cygnus_buccinator_juv_Scarborough_Bluffs_Toronto.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cygnus_buccinator_juv_Scarborough_Bluffs_Toronto.jpg/330px-Cygnus_buccinator_juv_Scarborough_Bluffs_Toronto.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cygnus_buccinator_juv_Scarborough_Bluffs_Toronto.jpg/960px-Cygnus_buccinator_juv_Scarborough_Bluffs_Toronto.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cygnus_buccinator_juv_Scarborough_Bluffs_Toronto.jpg/1280px-Cygnus_buccinator_juv_Scarborough_Bluffs_Toronto.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cygnus_buccinator_juv_Scarborough_Bluffs_Toronto.jpg/3840px-Cygnus_buccinator_juv_Scarborough_Bluffs_Toronto.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Cygnus buccinator juv Scarborough Bluffs Toronto"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Cygnus_buccinator_juv_Scarborough_Bluffs_Toronto.jpg">Mykola Swarnyk</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+
+
+========================================================================
+4. Лебедь-кликун (Cygnus cygnus) [id: cygnus-cygnus]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Cygnus_cygnus_Marquenterre_hdsr_MkIV_2019_08_16_1026.jpg" title="Hyppolyte de Saint-Rambert, CC BY 4.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Cygnus_cygnus_Marquenterre_hdsr_MkIV_2019_08_16_1026.jpg/960px-Cygnus_cygnus_Marquenterre_hdsr_MkIV_2019_08_16_1026.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Cygnus_cygnus_Marquenterre_hdsr_MkIV_2019_08_16_1026.jpg/330px-Cygnus_cygnus_Marquenterre_hdsr_MkIV_2019_08_16_1026.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Cygnus_cygnus_Marquenterre_hdsr_MkIV_2019_08_16_1026.jpg/960px-Cygnus_cygnus_Marquenterre_hdsr_MkIV_2019_08_16_1026.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Cygnus_cygnus_Marquenterre_hdsr_MkIV_2019_08_16_1026.jpg/1280px-Cygnus_cygnus_Marquenterre_hdsr_MkIV_2019_08_16_1026.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Cygnus_cygnus_Marquenterre_hdsr_MkIV_2019_08_16_1026.jpg/3840px-Cygnus_cygnus_Marquenterre_hdsr_MkIV_2019_08_16_1026.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Cygnus cygnus Marquenterre hdsr MkIV 2019 08 16 1026"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Cygnus_cygnus_Marquenterre_hdsr_MkIV_2019_08_16_1026.jpg">Hyppolyte de Saint-Rambert</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+5. Американский лебедь (Cygnus columbianus) [id: cygnus-columbianus]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Tundra_Swan_(Cygnus_columbianus)_(8571142484).jpg" title="Dominic Sherony, CC BY-SA 2.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Tundra_Swan_%28Cygnus_columbianus%29_%288571142484%29.jpg/960px-Tundra_Swan_%28Cygnus_columbianus%29_%288571142484%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Tundra_Swan_%28Cygnus_columbianus%29_%288571142484%29.jpg/330px-Tundra_Swan_%28Cygnus_columbianus%29_%288571142484%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Tundra_Swan_%28Cygnus_columbianus%29_%288571142484%29.jpg/960px-Tundra_Swan_%28Cygnus_columbianus%29_%288571142484%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Tundra_Swan_%28Cygnus_columbianus%29_%288571142484%29.jpg/1280px-Tundra_Swan_%28Cygnus_columbianus%29_%288571142484%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Tundra Swan (Cygnus columbianus) (8571142484)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Tundra_Swan_(Cygnus_columbianus)_(8571142484).jpg">Dominic Sherony</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons
+
+
+========================================================================
+6. Сухонос (Anser cygnoides) [id: anser-cygnoides]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Schwanengans_Berlin.JPG" title="UrLunkwill, CC BY-SA 3.0 DE, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Schwanengans_Berlin.JPG/960px-Schwanengans_Berlin.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Schwanengans_Berlin.JPG/330px-Schwanengans_Berlin.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Schwanengans_Berlin.JPG/960px-Schwanengans_Berlin.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Schwanengans_Berlin.JPG/1280px-Schwanengans_Berlin.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Schwanengans_Berlin.JPG/3840px-Schwanengans_Berlin.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Schwanengans Berlin"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Schwanengans_Berlin.JPG">UrLunkwill</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/de/deed.en">CC BY-SA 3.0 DE</a>, via Wikimedia Commons
+
+
+========================================================================
+7. Гуменник (Anser fabalis) [id: anser-fabalis]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Anser_fabalis_fabalis_(Taiga_Bean_Goose),_Naturschutzgebiet_Schellbruch,_L%C3%BCbeck,_Germany.jpg" title="Hobbyfotowiki, CC0, via Wikimedia Commons"><img width="600" height="399" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Anser_fabalis_fabalis_%28Taiga_Bean_Goose%29%2C_Naturschutzgebiet_Schellbruch%2C_L%C3%BCbeck%2C_Germany.jpg/960px-Anser_fabalis_fabalis_%28Taiga_Bean_Goose%29%2C_Naturschutzgebiet_Schellbruch%2C_L%C3%BCbeck%2C_Germany.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Anser_fabalis_fabalis_%28Taiga_Bean_Goose%29%2C_Naturschutzgebiet_Schellbruch%2C_L%C3%BCbeck%2C_Germany.jpg/330px-Anser_fabalis_fabalis_%28Taiga_Bean_Goose%29%2C_Naturschutzgebiet_Schellbruch%2C_L%C3%BCbeck%2C_Germany.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Anser_fabalis_fabalis_%28Taiga_Bean_Goose%29%2C_Naturschutzgebiet_Schellbruch%2C_L%C3%BCbeck%2C_Germany.jpg/960px-Anser_fabalis_fabalis_%28Taiga_Bean_Goose%29%2C_Naturschutzgebiet_Schellbruch%2C_L%C3%BCbeck%2C_Germany.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Anser_fabalis_fabalis_%28Taiga_Bean_Goose%29%2C_Naturschutzgebiet_Schellbruch%2C_L%C3%BCbeck%2C_Germany.jpg/1280px-Anser_fabalis_fabalis_%28Taiga_Bean_Goose%29%2C_Naturschutzgebiet_Schellbruch%2C_L%C3%BCbeck%2C_Germany.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Bean goose (Anser fabalis), Lübeck, Schleswig-Holstein"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Anser_fabalis_fabalis_(Taiga_Bean_Goose),_Naturschutzgebiet_Schellbruch,_L%C3%BCbeck,_Germany.jpg">Hobbyfotowiki</a>, CC0, via Wikimedia Commons
+
+
+========================================================================
+8. Короткоклювый гуменник (Anser brachyrhynchus) [id: anser-brachyrhynchus]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:2019-04-21_Anser_brachyrhynchus,_Killingworth_Lake,_Northumberland_1.jpg" title="MPF, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="450" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2019-04-21_Anser_brachyrhynchus%2C_Killingworth_Lake%2C_Northumberland_1.jpg/960px-2019-04-21_Anser_brachyrhynchus%2C_Killingworth_Lake%2C_Northumberland_1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2019-04-21_Anser_brachyrhynchus%2C_Killingworth_Lake%2C_Northumberland_1.jpg/330px-2019-04-21_Anser_brachyrhynchus%2C_Killingworth_Lake%2C_Northumberland_1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2019-04-21_Anser_brachyrhynchus%2C_Killingworth_Lake%2C_Northumberland_1.jpg/960px-2019-04-21_Anser_brachyrhynchus%2C_Killingworth_Lake%2C_Northumberland_1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/2019-04-21_Anser_brachyrhynchus%2C_Killingworth_Lake%2C_Northumberland_1.jpg/1280px-2019-04-21_Anser_brachyrhynchus%2C_Killingworth_Lake%2C_Northumberland_1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Pink-footed Goose (Anser brachyrhynchus), Killingworth Lake, Northumberland"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:2019-04-21_Anser_brachyrhynchus,_Killingworth_Lake,_Northumberland_1.jpg">MPF</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
+========================================================================
+9. Белолобый гусь (Anser albifrons) [id: anser-albifrons]
+========================================================================
+[Фото 1]
+Подпись: На плаву
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Greater_white-fronted_goose_(15092).jpg" title="Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="425" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Greater_white-fronted_goose_%2815092%29.jpg/960px-Greater_white-fronted_goose_%2815092%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Greater_white-fronted_goose_%2815092%29.jpg/330px-Greater_white-fronted_goose_%2815092%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Greater_white-fronted_goose_%2815092%29.jpg/960px-Greater_white-fronted_goose_%2815092%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Greater_white-fronted_goose_%2815092%29.jpg/1280px-Greater_white-fronted_goose_%2815092%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Greater_white-fronted_goose_%2815092%29.jpg/3840px-Greater_white-fronted_goose_%2815092%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Vagrant greater white-fronted goose in Brooklyn"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Greater_white-fronted_goose_(15092).jpg">Rhododendrites</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+[Фото 2]
+Подпись: В полете
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Greater_white-fronted_goose_in_flight-1413.jpg" title="Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Greater_white-fronted_goose_in_flight-1413.jpg/960px-Greater_white-fronted_goose_in_flight-1413.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Greater_white-fronted_goose_in_flight-1413.jpg/330px-Greater_white-fronted_goose_in_flight-1413.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Greater_white-fronted_goose_in_flight-1413.jpg/960px-Greater_white-fronted_goose_in_flight-1413.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Greater_white-fronted_goose_in_flight-1413.jpg/1280px-Greater_white-fronted_goose_in_flight-1413.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Greater white-fronted goose in flight-1413"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Greater_white-fronted_goose_in_flight-1413.jpg">Frank Schulenburg</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons
+
+
+
+========================================================================
+10. Пискулька (Anser erythropus) [id: anser-erythropus]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Lesser_white_fronted_goose_(Anser_erythropus)_(1).JPG" title="Ken Billington, CC BY-SA 3.0, via Wikimedia Commons"><img width="330" height="186" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Lesser_white_fronted_goose_%28Anser_erythropus%29_%281%29.JPG/330px-Lesser_white_fronted_goose_%28Anser_erythropus%29_%281%29.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Lesser_white_fronted_goose_%28Anser_erythropus%29_%281%29.JPG/330px-Lesser_white_fronted_goose_%28Anser_erythropus%29_%281%29.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w" sizes="auto" loading="lazy" alt="Lesser white fronted goose (Anser erythropus) (1)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Lesser_white_fronted_goose_(Anser_erythropus)_(1).JPG">Ken Billington</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons
+
+
+========================================================================
+11. Серый гусь (Anser anser) [id: anser-anser]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Graugans_Anser_Anser.jpg" title="H005, denoised by Pro2, Public domain, via Wikimedia Commons"><img width="600" height="399" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Graugans_Anser_Anser.jpg/960px-Graugans_Anser_Anser.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Graugans_Anser_Anser.jpg/330px-Graugans_Anser_Anser.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Graugans_Anser_Anser.jpg/960px-Graugans_Anser_Anser.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Graugans_Anser_Anser.jpg/1280px-Graugans_Anser_Anser.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Graugans_Anser_Anser.jpg/3840px-Graugans_Anser_Anser.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="File:Graugans Anser Anser.jpg"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Graugans_Anser_Anser.jpg">H005, denoised by Pro2</a>, Public domain, via Wikimedia Commons
+
+
+========================================================================
+12. Горный гусь (Anser indicus) [id: anser-indicus]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Bar-headed_Goose_(Anser_indicus).jpg" title="Imran Shah, CC BY-SA 2.0, via Wikimedia Commons"><img width="600" height="415" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Bar-headed_Goose_%28Anser_indicus%29.jpg/960px-Bar-headed_Goose_%28Anser_indicus%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Bar-headed_Goose_%28Anser_indicus%29.jpg/330px-Bar-headed_Goose_%28Anser_indicus%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Bar-headed_Goose_%28Anser_indicus%29.jpg/960px-Bar-headed_Goose_%28Anser_indicus%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Bar-headed_Goose_%28Anser_indicus%29.jpg/1280px-Bar-headed_Goose_%28Anser_indicus%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Bar-headed Goose (Anser indicus)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Bar-headed_Goose_(Anser_indicus).jpg">Imran Shah</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>, via Wikimedia Commons
+
+
+========================================================================
+13. Белый гусь (Anser caerulescens) [id: anser-caerulescens]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Snow_Goose_(24510697391).jpg" title="Andy Reago &amp; Chrissy McClarren, CC BY 2.0, via Wikimedia Commons"><img width="600" height="462" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Snow_Goose_%2824510697391%29.jpg/960px-Snow_Goose_%2824510697391%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Snow_Goose_%2824510697391%29.jpg/330px-Snow_Goose_%2824510697391%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Snow_Goose_%2824510697391%29.jpg/960px-Snow_Goose_%2824510697391%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Snow_Goose_%2824510697391%29.jpg/1280px-Snow_Goose_%2824510697391%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Snow Goose (24510697391)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Snow_Goose_(24510697391).jpg">Andy Reago &amp; Chrissy McClarren</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons
+
+
+========================================================================
+14. Гусь Росса (Anser rossii) [id: anser-rossii]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Ross%27s_Goose_(Chen_rossii)_(23321411711).jpg" title="Andrew C, CC BY 2.0, via Wikimedia Commons"><img width="600" height="400" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ross%27s_Goose_%28Chen_rossii%29_%2823321411711%29.jpg/960px-Ross%27s_Goose_%28Chen_rossii%29_%2823321411711%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ross%27s_Goose_%28Chen_rossii%29_%2823321411711%29.jpg/330px-Ross%27s_Goose_%28Chen_rossii%29_%2823321411711%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ross%27s_Goose_%28Chen_rossii%29_%2823321411711%29.jpg/960px-Ross%27s_Goose_%28Chen_rossii%29_%2823321411711%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ross%27s_Goose_%28Chen_rossii%29_%2823321411711%29.jpg/1280px-Ross%27s_Goose_%28Chen_rossii%29_%2823321411711%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w, https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ross%27s_Goose_%28Chen_rossii%29_%2823321411711%29.jpg/3840px-Ross%27s_Goose_%28Chen_rossii%29_%2823321411711%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 3840w" sizes="auto" loading="lazy" alt="Ross&#039;s goose (Anser rossii)"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Ross%27s_Goose_(Chen_rossii)_(23321411711).jpg">Andrew C</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons
+
+
+========================================================================
+15. Гусь-белошей (Anser canagicus) [id: anser-canagicus]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: <a href="https://commons.wikimedia.org/wiki/File:Anser_canagicus_(captive)_5.jpg" title="alegri / 4freephotos.com, CC BY 3.0, via Wikimedia Commons"><img width="600" height="398" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Anser_canagicus_%28captive%29_5.jpg/960px-Anser_canagicus_%28captive%29_5.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Anser_canagicus_%28captive%29_5.jpg/330px-Anser_canagicus_%28captive%29_5.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 330w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Anser_canagicus_%28captive%29_5.jpg/960px-Anser_canagicus_%28captive%29_5.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 960w, https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Anser_canagicus_%28captive%29_5.jpg/1280px-Anser_canagicus_%28captive%29_5.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail 1280w" sizes="auto" loading="lazy" alt="Anser canagicus (captive) 5"></a>
+Автор: <a href="https://commons.wikimedia.org/wiki/File:Anser_canagicus_(captive)_5.jpg">alegri / 4freephotos.com</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons
+
+
+========================================================================
+16. Чёрная казарка (Branta bernicla) [id: branta-bernicla]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: 
+Автор: 
+
+
+========================================================================
+17. Белощёкая казарка (Branta leucopsis) [id: branta-leucopsis]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: 
+Автор: 
+
+
+========================================================================
+18. Малая канадская казарка (Branta hutchinsii) [id: branta-hutchinsii]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: 
+Автор: 
+
+
+========================================================================
+19. Канадская казарка (Branta canadensis) [id: branta-canadensis]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: 
+Автор: 
+
+
+========================================================================
+20. Краснозобая казарка (Branta ruficollis) [id: branta-ruficollis]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: 
+Автор: 
+
+
+========================================================================
+21. Огарь (красная утка) (Tadorna ferruginea) [id: tadorna-ferruginea]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+22. Пеганка (Tadorna tadorna) [id: tadorna-tadorna]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+23. Мандаринка (Aix galericulata) [id: aix-galericulata]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+24. Свиязь (Anas penelope) [id: anas-penelope]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+25. Американская свиязь (Anas americana) [id: anas-americana]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+26. Касатка (косатый селезень) (Anas falcata) [id: anas-falcata]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+27. Серая утка (Anas strepera) [id: anas-strepera]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+28. Чирок-клоктун (Anas formosa) [id: anas-formosa]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+29. Чирок-свистунок (Anas crecca) [id: anas-crecca]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+30. Зеленокрылый чирок (Anas carolinensis) [id: anas-carolinensis]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+31. Кряква (Anas platyrhynchos) [id: anas-platyrhynchos]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+32. Пестроносая кряква (Anas poecilorhyncha) [id: anas-poecilorhyncha]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: 
+Автор: 
+
+
+========================================================================
+33. Чёрная кряква (Anas zonorhyncha) [id: anas-zonorhyncha]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: 
+Автор: 
+
+
+========================================================================
+34. Шилохвость (Anas acuta) [id: anas-acuta]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+35. Чирок-трескунок (Anas querquedula) [id: anas-querquedula]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+36. Широконоска (Anas clypeata) [id: anas-clypeata]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+37. Мраморный чирок (Marmaronetta angustirostris) [id: marmaronetta-angustirostris]
+========================================================================
+[Фото 1]
+Подпись: 
+HTML: 
+Автор: 
+
+
+========================================================================
+38. Красноносый нырок (Netta rufina) [id: netta-rufina]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+39. Красноголовый нырок (Aythya ferina) [id: aythya-ferina]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+40. Парусиновый нырок (Aythya valisineria) [id: aythya-valisineria]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+41. Американский красноголовый нырок (Aythya americana) [id: aythya-americana]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+42. Белоглазый нырок (белоглазая чернеть) (Aythya nyroca) [id: aythya-nyroca]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+43. Бэров нырок (нырок Бэра) (Aythya baeri) [id: aythya-baeri]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+44. Хохлатая чернеть (Aythya fuligula) [id: aythya-fuligula]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+45. Морская чернеть (Aythya marila) [id: aythya-marila]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+46. Малая морская чернеть (Aythya affinis) [id: aythya-affinis]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+47. Обыкновенная гага (Somateria mollissima) [id: somateria-mollissima]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+48. Гага-гребенушка (Somateria spectabilis) [id: somateria-spectabilis]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+49. Очковая гага (Somateria fischeri) [id: somateria-fischeri]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+50. Сибирская (Стеллерова) гага (Polysticta stelleri) [id: polysticta-stelleri]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+51. Каменушка (Histrionicus histrionicus) [id: histrionicus-histrionicus]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+52. Морянка (Clangula hyemalis) [id: clangula-hyemalis]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+53. Американская синьга (Melanitta americana) [id: melanitta-americana]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+54. Синьга (Melanitta nigra) [id: melanitta-nigra]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+55. Пестроносый турпан (Melanitta perspicillata) [id: melanitta-perspicillata]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+56. Турпан (Melanitta fusca) [id: melanitta-fusca]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+57. Горбоносый турпан (Melanitta deglandi) [id: melanitta-deglandi]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+58. Гоголь (Bucephala clangula) [id: bucephala-clangula]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+59. Исландский гоголь (Bucephala islandica) [id: bucephala-islandica]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+60. Гоголь-головастик (малый гоголь) (Bucephala albeola) [id: bucephala-albeola]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+61. Луток (Mergus albellus (Mergellus albellus)) [id: mergus-albellus]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+62. Длинноносый (средний) крохаль (Mergus serrator) [id: mergus-serrator]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+63. Большой крохаль (Mergus merganser) [id: mergus-merganser]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+64. Чешуйчатый крохаль (Mergus squamatus) [id: mergus-squamatus]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
+
+
+========================================================================
+65. Савка (Oxyura leucocephala) [id: oxyura-leucocephala]
+========================================================================
+[Фото 1]
+Подпись: Самец
+HTML: 
+Автор: 
+
+[Фото 2]
+Подпись: Самка
+HTML: 
+Автор: 
